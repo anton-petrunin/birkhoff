@@ -21,7 +21,7 @@ There are two types of pencils:
 and  
 \emph{parallel pencils} contain pairwise parallel lines.
 
-Any two lines completely determine the pencil containing both.
+Any two distinct lines determine a pencil.
 
 A point $P$ in the Euclidean plane uniquely defines a central pencil with the center at $P$.
 Let us add one \index{point!ideal point}\index{ideal!point}\emph{ideal point} for each parallel pencil,
@@ -165,8 +165,8 @@ Moreover, a projective transformation is either affine or, in a suitable coordin
 and an affine transformation.
 \end{thm}
 
-\parit{Proof.}
-Choose an $(x,y)$-coordinate system so that the line $\ell$ is defined by the equation $y=0$. 
+\parit{Proof.} If $\ell$ is already ideal, take the identity.
+Otherwise, choose an $(x,y)$-coordinate system so that the line $\ell$ is defined by the equation $y=0$.
 Then the extension of $\beta$ gives the needed transformation.
 
 Fix a projective transformation $\gamma$.
@@ -242,6 +242,8 @@ Then the points $X$, $Y$, and $Z$ are collinear.
 }
 
 \parit{Proof.}
+Let us assume that all 9 points $A$, $B$, $C$, $A'$, $B'$, $C'$, $X$, $Y$, and $Z$ are distinct; if this is not the case, then the proof is simpler.
+
 We may assume that the line $(XY)$ is ideal.
 If not, apply a perspective projection that sends the line $(XY)$ to the ideal line.
 
@@ -319,9 +321,8 @@ Finish the proof of Pappus' theorem using the idea described above.
 The following exercise gives a partial converse to Pappus' theorem.
 
 \begin{thm}{Exercise}\label{ex:pappus-converse}
-Given two triples of points $A$, $B$, $C$,
-and $A'$, $B'$, $C'$,
-suppose that distinct points $X$, $Y$, and $Z$ are the unique intersection points of $(BC')$ and $(B'C)$, $(CA')$ and $(C'A)$,
+Consider two nondegenerate triangle $ABC$ and $A'B'C'$.
+Suppose that distinct points $X$, $Y$, and $Z$ are the unique intersection points of $(BC')$ and $(B'C)$, $(CA')$ and $(C'A)$,
 and $(AB')$ and $(A'B)$, respectively.
 Assume that the triples $A$, $B$, $C$,
 and $X$, $Y$, $Z$ are collinear.
@@ -441,10 +442,10 @@ For example, the dual statement of  ``the points $X$, $Y$, and $Z$ lie on one li
 would be the ``lines $x$, $y$, and $z$ intersect at one point $L$''.
 Let us formulate the dual statement for Desargues' theorem~\ref{thm:desargues}.
 
-
 \begin{thm}{Dual Desargues' theorem}\label{thm:dual-desargues}\index{Desargues' theorem}
 Let $X$, $Y$, and $Z$ be the unique intersection points of $(BC)$ and $(B'C')$, $(CA)$ and $(C'A')$,
 and $(AB)$ and $(A'B')$, respectively.
+Suppose that triangles $ABC$ and $A'B'C'$ are nondegenerate.
 If the points $X$, $Y$, and~$Z$ are collinear, then the lines $(AA')$, $(BB')$, and $(CC')$ are concurrent.
 \end{thm}
 
@@ -467,7 +468,7 @@ Solve the following construction problem
 \item\label{ex:dual-desargues-construction:pappus} using Pappus' theorem or its dual.
 \end{enumerate}
 \parbf{Problem.}
-Given two parallel lines, construct a third parallel line thru a given point with a ruler only.
+Given two distinct parallel lines and a point off both, construct a third parallel line thru a given point with a ruler only.
 \end{thm}
 
 \section{The polar and the pole}
@@ -480,7 +481,8 @@ Assume $\Gamma$ is a circle in the plane and $P\notin \Gamma$.
 \includegraphics{mppics/pic-290}
 \end{figure}
 Draw two lines $x$ and $y$ thru $P$ that intersect $\Gamma$ at two pairs of points $X$, $X'$ and $Y$, $Y'$.
-Let $Z=(XY)\cap(X'Y')$ and $Z'=(XY')\cap(X'Y)$.
+Suppose $Z$ and $Z'$ are the only points in the intersections
+$(XY)\cap(X'Y')$ and $(XY')\cap(X'Y)$.
 Consider the line $p=(ZZ')$.
 
 \begin{thm}{Claim}\label{clm:polar}
@@ -506,7 +508,7 @@ The point $P$ is called the \index{pole}\emph{pole} of the line $p$ with respect
 
 \begin{thm}{Exercise}\label{ex:revert}
 Reverse the described construction.
-That is, given a circle $\Gamma$ and a line $p$ that is not tangent to $\Gamma$, construct a point $P$ such that the described construction for $P$ and $\Gamma$ produces the line $p$.
+That is, given a circle $\Gamma$ and a line $p$, construct a point $P$ (if it exists) such that the described construction for $P$ and $\Gamma$ produces the line~$p$.
 \end{thm}
 
 \begin{thm}{Exercise}\label{ex:tangent ruler}
@@ -514,7 +516,7 @@ Let $p$ be a polar line of a point $P$ with respect to the circle~$\Gamma$.
 Suppose $p$ intersects $\Gamma$ at points $V$ and~$W$.
 Show that the lines $(PV)$ and $(PW)$ are tangent to~$\Gamma$.
 
-Provide a ruler-only construction of the tangent lines to the given circle $\Gamma$ thru the given point $P\notin\Gamma$.
+Provide a ruler-only construction of the tangent lines to the given circle $\Gamma$ thru the given point $P$ outside of $\Gamma$.
 \end{thm}
 
 \begin{thm}{Exercise}\label{ex:concentric-circ}
