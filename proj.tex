@@ -24,8 +24,8 @@ and
 Any two distinct lines determine a pencil.
 
 A point $P$ in the Euclidean plane uniquely defines a central pencil with the center at $P$.
-Let us add one \index{point!ideal point}\index{ideal!point}\emph{ideal point} for each parallel pencil,
-assuming that all these ideal points lie on one \index{line!ideal line}\index{ideal!line}\emph{ideal line}.
+Let us add one \index{point!ideal point}\index{ideal!point}\emph{ideal point} for each parallel pencil.
+To join pairs of ideal points, we put all ideal points on one new line that will be called  \index{line!ideal line}\index{ideal!line}\emph{ideal line}.
 We also assume that the ideal line belongs to each parallel pencil.
 
 We obtain the so-called \index{projective!plane}\emph{projective plane} (or  the \index{projective!completion}\emph{projective completion} of the original plane). 
@@ -38,7 +38,8 @@ Therefore the projective completion contains all the points in the $(x,y)$-plane
 
 \section{Euclidean space}
 
-Let us revisit the construction of the metric $d_2$ (Section~\ref{sec:Metric spaces}), but this time in three-dimensional space.
+We are going to model both ordinary and ideal points by lines thru the origin in the three-dimensional space $\mathbb{R}^3$.
+First let us define the metric $d_2$ (Section~\ref{sec:Metric spaces}) on $\mathbb{R}^3$ instead of $\mathbb{R}^2$.
 
 Consider $\mathbb{R}^3$, which represents the set of all triples $(x,y,z)$ of real numbers.
 Let  $A=(x_A,y_A,z_A)$ and $B=(x_B,y_B,z_B)$ be arbitrary points in $\mathbb{R}^3$.
@@ -161,12 +162,12 @@ provides another source of examples of projective transformations.
 Given a line $\ell$ in the projective plane, there is a perspective projection that sends $\ell$ to the ideal line.
 
 Moreover, a projective transformation is either affine or, in a suitable coordinate system, it can be written as a composition of the extension of the perspective projection
-\[\beta\:(x,y)\mapsto (\tfrac xy,\tfrac 1y)\]
+\[\beta\:(x,y)\mapsto (\tfrac 1x,\tfrac yx)\]
 and an affine transformation.
 \end{thm}
 
 \parit{Proof.} If $\ell$ is already ideal, take the identity.
-Otherwise, choose an $(x,y)$-coordinate system so that the line $\ell$ is defined by the equation $y=0$.
+Otherwise, choose an $(x,y)$-coordinate system so that the line $\ell$ is defined by the equation $x=0$.
 Then the extension of $\beta$ gives the needed transformation.
 
 Fix a projective transformation $\gamma$.
@@ -184,7 +185,7 @@ Note that $\beta$ is self-inverse; therefore
 \qeds
 
 \begin{thm}{Exercise}\label{ex:proj-cross-ratio}
-Let $P\mapsto P'$ be (a) an affine transformation, (b) the perspective projection defined by $(x,y)\mapsto (\tfrac xy,\tfrac 1y)$, or (c) an arbitrary projective transformation.
+Let $P\mapsto P'$ be (a) an affine transformation, (b) the perspective projection defined by $(x,y)\mapsto (\tfrac 1x,\tfrac yx)$, or (c) an arbitrary projective transformation.
 Suppose $P_1,P_2,P_3,P_4$ are distinct points on one line.
 Show that 
 \[\frac{P_1P_2\cdot P_3P_4}{P_2P_3\cdot P_4P_1}=\frac{P'_1P'_2\cdot P'_3P'_4}{P'_2P'_3\cdot P'_4P'_1}\]
@@ -242,7 +243,7 @@ Then the points $X$, $Y$, and $Z$ are collinear.
 }
 
 \parit{Proof.}
-Let us assume that all 9 points $A$, $B$, $C$, $A'$, $B'$, $C'$, $X$, $Y$, and $Z$ are distinct; if this is not the case, then the proof is simpler.
+If triple $A$, $B$, $C$ or $A'$, $B'$, $C'$ is collinear, then the conclusion is immediate.
 
 We may assume that the line $(XY)$ is ideal.
 If not, apply a perspective projection that sends the line $(XY)$ to the ideal line.
@@ -321,7 +322,7 @@ Finish the proof of Pappus' theorem using the idea described above.
 The following exercise gives a partial converse to Pappus' theorem.
 
 \begin{thm}{Exercise}\label{ex:pappus-converse}
-Consider two nondegenerate triangle $ABC$ and $A'B'C'$.
+Let $A$, $B$, $C$ and $A'$, $B'$, $C'$ are two tripes of distinct points.
 Suppose that distinct points $X$, $Y$, and $Z$ are the unique intersection points of $(BC')$ and $(B'C)$, $(CA')$ and $(C'A)$,
 and $(AB')$ and $(A'B)$, respectively.
 Assume that the triples $A$, $B$, $C$,
@@ -350,7 +351,7 @@ Assume a bijection $P\leftrightarrow p$ between the set of lines and the set of 
 \includegraphics{mppics/pic-242}
 \hskip15mm
 \includegraphics{mppics/pic-244}
-\caption*{Dual configurations.}
+\caption*{$\{B\}= p\cap q$ on the left corresponds to $b=(PQ)$ on the right.}
 \end{figure}
 That is,
 given a point $P$, we denote by $p$ the corresponding line;
@@ -423,19 +424,6 @@ Both conditions \ref{iff-dual} are equivalent to $\dot P\perp \dot L$;
 hence the result follows.
 \qeds
 
-\begin{thm}{Exercise}\label{ex:dula-coordinates}
-Consider the Euclidean plane with $(x,y)$-coordinates; suppose that $O$ denotes the origin.
-Given a point $P\ne O$ with coordinates $(a,b)$ consider the line $p$ 
-given by the equation 
-$a\cdot x+b\cdot y=1$.
-
-Show that the correspondence $P\mapsto p$ can be extended to a duality of the projective plane.
-
-Which line corresponds to $O$?
-
-Which point corresponds to the line  $a\cdot x\z+b\cdot y=0$?
-\end{thm}
-
 Duality says that lines and points have the same rights in terms of incidence.
 In particular, we can formulate an equivalent dual statement for  any statement in projective geometry.
 For example, the dual statement of  ``the points $X$, $Y$, and $Z$ lie on one line $\ell$''
@@ -446,7 +434,7 @@ Let us formulate the dual statement for Desargues' theorem~\ref{thm:desargues}.
 Let $X$, $Y$, and $Z$ be the unique intersection points of $(BC)$ and $(B'C')$, $(CA)$ and $(C'A')$,
 and $(AB)$ and $(A'B')$, respectively.
 Suppose that triangles $ABC$ and $A'B'C'$ are nondegenerate.
-If the points $X$, $Y$, and~$Z$ are collinear, then the lines $(AA')$, $(BB')$, and $(CC')$ are concurrent.
+If the points $X$, $Y$, and~$Z$ are are distinct and collinear, then the lines $(AA')$, $(BB')$, and $(CC')$ are concurrent.
 \end{thm}
 
 In this theorem, the points $X$, $Y$, and $Z$ 
@@ -468,14 +456,27 @@ Solve the following construction problem
 \item\label{ex:dual-desargues-construction:pappus} using Pappus' theorem or its dual.
 \end{enumerate}
 \parbf{Problem.}
-Given two distinct parallel lines and a point off both, construct a third parallel line thru a given point with a ruler only.
+Given two distinct parallel lines and a point off both, construct a third parallel line thru that point with a ruler only.
 \end{thm}
 
 \section{The polar and the pole}
 
+\begin{thm}{Exercise}\label{ex:dula-coordinates}
+Consider the Euclidean plane with $(x,y)$-coordinates; suppose that $O$ denotes the origin.
+Given a point $P\ne O$ with coordinates $(a,b)$ consider the line $p$
+given by the equation
+$a\cdot x+b\cdot y=1$.
+
+Show that the correspondence $P\mapsto p$ can be extended to a duality of the projective plane.
+
+Which line corresponds to $O$?
+
+Which point corresponds to the line  $a\cdot x\z+b\cdot y=0$?
+\end{thm}
+
 In this section, we describe a powerful trick that can be used in the constructions with a ruler.
 
-Assume $\Gamma$ is a circle in the plane and $P\notin \Gamma$.
+Assume $\Gamma$ is a circle in the Eulidean plane and $P\notin \Gamma$.
 \begin{figure}[!ht]
 \centering
 \includegraphics{mppics/pic-290}
