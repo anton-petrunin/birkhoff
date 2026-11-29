@@ -6,7 +6,7 @@
 %\raggedcolumns\setlength{\multicolsep}{-15mm}
 \spell{\begin{multicols}{2}}{}
 
-\chapter[Hints]{\vspace*{-15mm}Hints\vspace*{-5mm}}
+\chapter[Hints]{\vspace*{-10mm}Hints\vspace*{-0mm}}
 \refstepcounter{chapter}
 \setcounter{eqtn}{0}
 
@@ -451,8 +451,13 @@ This way we have proved the ``if'' part.
 To prove the ``only if'' part, you need to switch $A$ and $B$ and
 repeat the above argument.
 
+
+
 \parbf{\ref{ex:side-angle}.}
 Apply \ref{ex:pbisec-side}, \ref{ex:between}, and \ref{thm:isos}.
+
+
+{
 
 \begin{wrapfigure}{r}{27mm}
 \vskip-0mm
@@ -462,6 +467,7 @@ Apply \ref{ex:pbisec-side}, \ref{ex:between}, and \ref{thm:isos}.
 
 \parbf{\ref{ex:construction-perpendicular}.}
 See the picture; the given data is marked in bold.
+
 
 \parbf{\ref{ex:2-reflections}.}
 Note that
@@ -484,6 +490,7 @@ Therefore,
  2\cdot \measuredangle ABC.
 \end{align*}
 
+}
 
 \parbf{\ref{ex:3-reflections}.}
 Choose an arbitrary nondegenerate triangle $ABC$.
@@ -534,31 +541,30 @@ Observe that $PM+MQ=P'M+MQ\z\ge P'Q$ and argue as in \ref{lem:perp<oblique}.
 \parbf{\ref{ex:inside-outside}.}
 Apply \ref{ex:obtuce} twice to $X$, $Y$, $P$, and the center.
 
+{
+
+\begin{wrapfigure}{r}{27mm}
+\vskip-4mm
+\centering
+\includegraphics{mppics/pic-328}
+\end{wrapfigure}
+
 \parbf{\ref{ex:chord-perp}.}
 Apply \ref{thm:perp-bisect}.
 
 \parbf{\ref{ex:tangent-circles-3}.}
 Apply \ref{ex:chord-perp}.
 
-{
-
-\begin{wrapfigure}[6]{r}{27mm}
-\vskip-0mm
-\centering
-\includegraphics{mppics/pic-328}
-\end{wrapfigure}
-
 \parbf{\ref{ex:center}.}
 See the picture; the given circle is marked in bold.
 
+}
 
 \parbf{\ref{ex:two-circ}.}
 Use \ref{ex:chord-perp} and \ref{perp:ex+un}.
 
 \parbf{\ref{ex:equal-tangents}.}
 Apply the reflection across the perpendicular bisector of $[AB]$.
-
-}
 
 \parbf{\ref{ex:tangent-circles}.}
 We can assume that $O\ne O'$; otherwise all three equivalences are immediate.
@@ -833,12 +839,12 @@ Show and use that $[PQ]$ constructed in the following picture is the diameter of
 \includegraphics{mppics/pic-335}
 \end{Figure}
 
-If $M\in(AB)$ then apply the following construction and show that $[MM']$ is the diameter of the Apollonian circle.
-
 \begin{Figure}
 \centering
 \includegraphics{mppics/pic-339}
 \end{Figure}
+
+If $M\in(AB)$ then apply the following construction and show that $[MM']$ is the diameter of the Apollonian circle.
 
 The construction is possible if $A$, $B$ and $M$ are distinct and $AM\ne BM$;
 explain why.
@@ -1634,7 +1640,7 @@ The latter contradicts that the map is a bijection.
 
 {
 
-\begin{wrapfigure}{r}{22mm}
+\begin{wrapfigure}{l}{22mm}
 \vskip-3mm
 \centering
 \includegraphics{mppics/pic-353}
@@ -1646,11 +1652,6 @@ Use it to prove the second statement.
 
 }
 
-\parbf{\ref{ex:circle=affine}.}
-Observe that $\alpha$ maps noncollinear triples of points to noncollinear ones.
-Therefore, $\alpha^{-1}$ maps collinear triples to collinear ones.
-It remains to apply \ref{ex:collinear=affine}.
-
 {
 
 \begin{wrapfigure}{r}{28mm}
@@ -1659,9 +1660,15 @@ It remains to apply \ref{ex:collinear=affine}.
 \includegraphics{mppics/pic-354}
 \end{wrapfigure}
 
+\parbf{\ref{ex:circle=affine}.}
+Observe that $\alpha$ maps noncollinear triples of points to noncollinear ones.
+Therefore, $\alpha^{-1}$ maps collinear triples to collinear ones.
+It remains to apply \ref{ex:collinear=affine}.
+
 \parbf{\ref{ex:midpoint-affine}.}
 It is sufficient to construct the midpoint of $[AB]$
 with a ruler and a parallel tool.
+
 Guess the construction from the picture.
 
 }
@@ -1735,16 +1742,19 @@ for $\triangle AA'C$ with $(BB')$.
 \refstepcounter{chapter}
 \setcounter{eqtn}{0}
 
-\parbf{\ref{ex:proj-cross-ratio}.}
-To prove \textit{(a)}, apply \ref{prop:affine-linear}.
+\parbf{\ref{ex:parallelogram-proj}.}
+Observe that extensions of the opposite sides of parallelogram intersect at different ideal points.
+Show and use that the transformation maps the ideal line to itself.
 
-To prove \textit{(b)}, suppose $P_i=(x_i,y_i)$;
+\parbf{\ref{ex:proj-cross-ratio}}; \textit{(a)}, apply \ref{prop:affine-linear}.
+
+\parit{(b)} Suppose $P_i=(x_i,y_i)$;
 show and use that 
 \[\frac{P_1P_2\cdot P_3P_4}{P_2P_3\cdot P_4P_1}
-=\left|\frac{(x_1-x_2)\cdot(x_3-x_4)}{(x_2-x_3)\cdot (x_4-x_1)}\right|\]
-if all $P_i$ lie on a horizontal line $y=b$, and
-\[\frac{P_1P_2\cdot P_3P_4}{P_2P_3\cdot P_4P_1}
 =\left|\frac{(y_1-y_2)\cdot(y_3-y_4)}{(y_2-y_3)\cdot (y_4-y_1)}\right|\]
+if all $P_i$ lie on a vertical line $x=b$, and
+\[\frac{P_1P_2\cdot P_3P_4}{P_2P_3\cdot P_4P_1}
+=\left|\frac{(x_1-x_2)\cdot(x_3-x_4)}{(x_2-x_3)\cdot (x_4-x_1)}\right|\]
 otherwise. (See \ref{ex:cross-ratio-area} for another proof.)
 
 To prove \textit{(c)}, apply \textit{(a)}, \textit{(b)}, and \ref{thm:moving}.
@@ -1772,17 +1782,18 @@ Therefore
 $\frac{OB}{OC}=\frac{OC'}{OB'}$.
 
 Show that $\angle BOC'$ and $\angle COB'$ either coincide or are vertical.
-Apply the SAS similarity condition, to get that
+Apply the SAS similarity condition to get that
 $\triangle OBC'\z\sim\triangle OCB'$ and $(BC')\parallel (CB')$.
 
 The case $(AB)\parallel(A'B')$ is similar.
 
 \parbf{\ref{ex:pappus-converse}.} Observe that the statement is equivalent to Pappus' theorem.
 
-\parbf{\ref{ex:desargues-construction};} \textit{(\ref{ex:desargues-construction:desargues}).}
+\parbf{\ref{ex:desargues-construction}} \textit{using Desargues' theorem.}
 Assume that the parallelogram is formed by the two pairs of parallel lines $(AB)\z\parallel (A'B')$ and $(BC)\parallel(B'C')$ and $\ell=(AC)$ in the notation of Desargues' theorem (\ref{thm:desargues}).
 
-\parit{(\ref{ex:desargues-construction:pappus}).} Suppose that the parallelogram is formed by the two pairs of parallel lines $(AB')\z\parallel (A'B)$ and $(BC')\parallel(B'C)$ and $\ell=(AC')$ in the notation of Pappus' theorem (\ref{thm:pappus}).
+\parit{Using  Pappus' theorem.}
+Suppose that the parallelogram is formed by the two pairs of parallel lines $(AB')\z\parallel (A'B)$ and $(BC')\parallel(B'C)$ and $\ell=(AC')$ in the notation of Pappus' theorem (\ref{thm:pappus}).
 
 \parbf{\ref{ex:dual-configurations};}
 \textit{(\ref{ex:dual-configurations:infty}).} Observe and use that $\square ABCD$ and $\square ABDX$ are parallelograms.
@@ -1795,19 +1806,6 @@ Assume there is a duality.
 Choose two distinct parallel lines $\ell$ and~$m$.
 Let $L$ and $M$ be their dual points.
 Set $s=(ML)$, then its dual point $S$ has to lie on both $\ell$ and $m$ --- a contradiction.
-
-\parbf{\ref{ex:dula-coordinates}.}
-Assume $M=(a,b)$ 
-and the line $s$ is given by the equation $p\cdot x+q\cdot y=1$.
-Then $M\in s$ is equivalent to $p\cdot a+q\cdot b=1$.
-
-This, in turn, is equivalent to $m\ni S$
-where $m$ is the line given by the equation 
-$a\cdot x+b\cdot y=1$ and $S=(p,q)$.
-
-To extend this bijection to the whole projective plane, assume that 
-(1) the ideal line corresponds to the origin 
-and (2) the ideal point given by the pencil of lines $b\cdot x-a\cdot y=c$ (for different values of $c$) corresponds to the line defined by $a\cdot x+b\cdot y=0$.
 
 \parbf{\ref{ex:dual-pappus}.}
 Assume one set of concurrent lines $a$, $b$, $c$, 
@@ -1836,14 +1834,15 @@ Then the lines $(PP')$, $(QQ')$, and $(RR')$ are concurrent.
 
 (The obtained configuration of nine points and nine lines is the same as in the original theorem and the obtained result is its reformulation.)
 
-\parbf{\ref{ex:dual-desargues-construction},} \textit{(\ref{ex:dual-desargues-construction:desargues})}.
+\parbf{\ref{ex:dual-desargues-construction}} \textit{using dual Desargues' theorem}.
 Assume $(AA')$ and $(BB')$ are the given lines and $C$ is the given point.
 Apply the dual Desargues' theorem (\ref{thm:dual-desargues}) to construct $C'$ so that $(AA')$, $(BB')$, and $(CC')$ are concurrent. 
 Since $(AA')\z\parallel (BB')$, 
 we get that 
 $(AA')\z\parallel (BB')\z\parallel (CC')$.
 
-\parit{\textit{(\ref{ex:dual-desargues-construction:pappus})}.} Assume that $P$ is the given point and $(R'Q)$, $(P'R)$ are the given parallel lines.
+\parit{Using dual Pappus' theorem.}
+Assume that $P$ is the given point and $(R'Q)$, $(P'R)$ are the given parallel lines.
 Try to construct point $Q'$ as in the dual Pappus' theorem (see the solution of \ref{ex:dual-pappus}).
 
 \parbf{\ref{ex:revert}.} Suppose $p=(QR)$; denote by $q$ and $r$ the dual lines produced by the construction.
@@ -1877,6 +1876,19 @@ The center is the intersection of $(PZ)$ and another line constructed in the sam
 Construct polar lines for two points on~$\ell$.
 Denote their intersection by $L$.
 Note that $\ell$ is polar to $L$ and therefore $(OL)\perp \ell$.
+
+\parbf{\ref{ex:dula-coordinates}.}
+Assume $M=(a,b)$
+and the line $s$ is given by the equation $p\cdot x+q\cdot y=1$.
+Then $M\in s$ is equivalent to $p\cdot a+q\cdot b=1$.
+
+This, in turn, is equivalent to $m\ni S$
+where $m$ is the line given by the equation
+$a\cdot x+b\cdot y=1$ and $S=(p,q)$.
+
+To extend this bijection to the whole projective plane, assume that
+(1) the ideal line corresponds to the origin
+and (2) the ideal point given by the pencil of lines $b\cdot x-a\cdot y=c$ (for different values of $c$) corresponds to the line defined by $a\cdot x+b\cdot y=0$.
 
 %\subsection*{Chapter~\ref{chap:sphere}}
 \refstepcounter{chapter}
@@ -2000,8 +2012,8 @@ We need to show that $\hat\ell\perp\hat m$ as arcs in the Euclidean plane.
 
 The point $Z$, where $s$ meets $t$, is the center of the circle $\Gamma$ containing~$\hat\ell$.
 
-If the extension of $m$ is passing thru $Z$, then the inversion across $\Gamma$ exchanges the ideal points of~$\hat\ell$.
-Consequently, $\hat\ell$ maps to itself. 
+If the extension of $m$ is passing thru $Z$, then the inversion across $\Gamma$ exchanges the ideal points of~$\hat m$.
+Consequently, $\hat m$ maps to itself.
 Hence the result.
 
 \parbf{\ref{ex:klein-for-angle-parallelism}.}

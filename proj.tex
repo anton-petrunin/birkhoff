@@ -6,8 +6,11 @@ In the Euclidean plane, two distinct lines might have one or zero points of inte
 (in the latter case the lines are parallel).
 We aim to extend the Euclidean plane by ideal points so that any two distinct lines will have exactly one point of intersection.
 
+{
+
 \begin{wrapfigure}{o}{31mm}
 \centering
+\vskip-7mm
 \includegraphics{mppics/pic-226}
 \vskip4mm
 \includegraphics{mppics/pic-228}
@@ -25,8 +28,10 @@ Any two distinct lines determine a pencil.
 
 A point $P$ in the Euclidean plane uniquely defines a central pencil with the center at $P$.
 Let us add one \index{point!ideal point}\index{ideal!point}\emph{ideal point} for each parallel pencil.
-To join pairs of ideal points, we put all ideal points on one new line that will be called  \index{line!ideal line}\index{ideal!line}\emph{ideal line}.
+To join pairs of ideal points, we put all ideal points on one new line that will be called the \index{line!ideal line}\index{ideal!line}\emph{ideal line}.
 We also assume that the ideal line belongs to each parallel pencil.
+
+}
 
 We obtain the so-called \index{projective!plane}\emph{projective plane} (or  the \index{projective!completion}\emph{projective completion} of the original plane). 
 It comes with an incidence structure --- we say that three points lie on one line if the corresponding pencils contain a common line.
@@ -51,7 +56,7 @@ The obtained metric space is called \index{Euclidean!space}\emph{Euclidean space
 
 A subset of points in $\mathbb{R}^3$ is called a \index{plane!in space}\emph{plane} if it can be
 described by an equation of the form
-$$a\cdot x+b\cdot y+c\cdot z+d=0,$$ 
+$a\cdot x+b\cdot y+c\cdot z+d=0$,
 where $a$, $b$, $c$, and $d$ are constants, and at least one of the values $a$, $b$ or $c$ is nonzero.
 
 It is straightforward to show the following:
@@ -88,14 +93,13 @@ where $\dot P$ and $\dot \ell$ are defined by the constructed bijections.
 \section{The perspective projection}
 \label{sec:perspective-projection}
 
-Let $O$ be a point that does not lie on planes $\Pi$ and $\Pi'$ in $\mathbb{R}^3$.
-
 \begin{wrapfigure}{o}{43mm}
 \centering
 \vskip-4mm
 \includegraphics{mppics/pic-230}
 \end{wrapfigure}
 
+Let $O$ be a point that does not lie on planes $\Pi$ and $\Pi'$ in $\mathbb{R}^3$.
 A \index{perspective projection}\emph{perspective projection from $\Pi$ to $\Pi'$ with center $O$} maps a point $P\z\in \Pi$
 to the intersection point $P'$ of the plane $\Pi'$ and the line $(OP)$.
 
@@ -113,8 +117,7 @@ By Observation~\ref{obs:bijections}, the perspective projection can be extended 
 \footnote{A similar story happened with inversion.
 Inversion is not defined at its center;
 moreover, the center is not an inverse of any point.
-To deal with this problem, we introduced the inversive plane, 
-which is the Euclidean plane extended by one ideal point.
+To deal with this problem, we extended the Euclidean plane extended by one ideal point.
 The same strategy works for the perspective projection $\Pi\to\Pi'$, but this time we need to add an ideal line.}
 
 For example, suppose $O$ is the origin of the $(x,y,z)$-coordinate space,
@@ -154,15 +157,17 @@ is called a \index{projective!transformation}\emph{projective transformation}.
 Any affine transformation defines  a projective transformation on the corresponding projective plane.
 We will call such projective transformations \index{affine transformation}\emph{affine}; 
 these are projective transformations that send the ideal line to itself.
-
-The extended perspective projection, as  discussed in the previous section, 
+The extended perspective projection, as  discussed in the previous section,
 provides another source of examples of projective transformations.
+
+\begin{thm}{Exercise}\label{ex:parallelogram-proj}
+Show that a projective transformation is affine if it maps some parallelogram to another parallelogram.
+\end{thm}
 
 \begin{thm}{Theorem}\label{thm:moving}
 Given a line $\ell$ in the projective plane, there is a perspective projection that sends $\ell$ to the ideal line.
 
-Moreover, a projective transformation is either affine or, in a suitable coordinate system, it can be written as a composition of the extension of the perspective projection
-\[\beta\:(x,y)\mapsto (\tfrac 1x,\tfrac yx)\]
+Moreover, a projective transformation is either affine or, in a suitable coordinate system, it can be written as a composition of the extension of the perspective projection $\beta\:(x,y)\mapsto (\tfrac 1x,\tfrac yx)$
 and an affine transformation.
 \end{thm}
 
@@ -189,7 +194,7 @@ Let $P\mapsto P'$ be (a) an affine transformation, (b) the perspective projectio
 Suppose $P_1,P_2,P_3,P_4$ are distinct points on one line.
 Show that 
 \[\frac{P_1P_2\cdot P_3P_4}{P_2P_3\cdot P_4P_1}=\frac{P'_1P'_2\cdot P'_3P'_4}{P'_2P'_3\cdot P'_4P'_1}\]
-if none of these points lies on the ideal line.
+if none of the eight points lies on the ideal line.
 In other words, each of these maps preserves the cross-ratio for quadruples of points on one line.
 
 \end{thm}
@@ -243,16 +248,9 @@ Then the points $X$, $Y$, and $Z$ are collinear.
 }
 
 \parit{Proof.}
-If triple $A$, $B$, $C$ or $A'$, $B'$, $C'$ is collinear, then the conclusion is immediate.
-
-We may assume that the line $(XY)$ is ideal.
+We may assume that $\triangle ABC$ and $\triangle A'B'C'$ are nondegenerate and that none of their vertices is the point of concurrence.
+Furthermore, we may assume that the line $(XY)$ is ideal.
 If not, apply a perspective projection that sends the line $(XY)$ to the ideal line.
-
-\begin{wrapfigure}{o}{40mm}
-\vskip-0mm
-\centering
-\includegraphics{mppics/pic-236}
-\end{wrapfigure}
 
 That is, we can assume that 
 \[(BC)\z\parallel (B'C')\quad\text{and}\quad(CA)\z\parallel (C'A'),\]
@@ -263,10 +261,16 @@ Assume that the lines $(AA')$, $(BB')$, and $(CC')$ intersect at a point~$O$.
 Since $(BC)\z\parallel (B'C')$, 
 the transversal property (\ref{thm:parallel-2}) implies that $\measuredangle OBC\z= \measuredangle OB'C'$ and $\measuredangle OCB\z= \measuredangle OC'B'$.
 By the AA similarity condition, $\triangle OBC\z\sim\triangle OB'C'$.
-In particular,
-\[\frac{OB}{OB'}=\frac{OC}{OC'}.\]
+It follows that
+\[\frac{OB}{OB'}=\frac{OC}{OC'}.\qquad\qquad\qquad\qquad\qquad\qquad\]
 
-In the same way, we get that $\triangle OAC\z\sim\triangle OA'C'$ and
+\begin{wrapfigure}{r}{40mm}
+\vskip-12mm
+\centering
+\includegraphics{mppics/pic-236}
+\end{wrapfigure}
+
+The same way, we get that $\triangle OAC\z\sim\triangle OA'C'$ and
 \[\frac{OA}{OA'}=\frac{OC}{OC'}.\]
 Therefore, 
 \[\frac{OA}{OA'}=\frac{OB}{OB'}.\]
@@ -322,7 +326,7 @@ Finish the proof of Pappus' theorem using the idea described above.
 The following exercise gives a partial converse to Pappus' theorem.
 
 \begin{thm}{Exercise}\label{ex:pappus-converse}
-Let $A$, $B$, $C$ and $A'$, $B'$, $C'$ are two tripes of distinct points.
+Let $A$, $B$, $C$ and $A'$, $B'$, $C'$ be two triples of distinct points.
 Suppose that distinct points $X$, $Y$, and $Z$ are the unique intersection points of $(BC')$ and $(B'C)$, $(CA')$ and $(C'A)$,
 and $(AB')$ and $(A'B)$, respectively.
 Assume that the triples $A$, $B$, $C$,
@@ -331,11 +335,7 @@ Show that the triple $A'$, $B'$, $C'$ is collinear.
 \end{thm}
 
 \begin{thm}{Exercise}\label{ex:desargues-construction}
-Solve the following construction problem
-\begin{enumerate}[(a)]
-\item\label{ex:desargues-construction:desargues} using Desargues' theorem;
-\item\label{ex:desargues-construction:pappus} using Pappus' theorem.
-\end{enumerate}
+Solve the following construction problem using Desargues' or  Pappus' theorem.
 \parbf{Problem.}
 Suppose a parallelogram and a line $\ell$ are given.
 Assume that $\ell$ crosses all sides (or their extensions) of the parallelogram at different points. 
@@ -434,7 +434,7 @@ Let us formulate the dual statement for Desargues' theorem~\ref{thm:desargues}.
 Let $X$, $Y$, and $Z$ be the unique intersection points of $(BC)$ and $(B'C')$, $(CA)$ and $(C'A')$,
 and $(AB)$ and $(A'B')$, respectively.
 Suppose that triangles $ABC$ and $A'B'C'$ are nondegenerate.
-If the points $X$, $Y$, and~$Z$ are are distinct and collinear, then the lines $(AA')$, $(BB')$, and $(CC')$ are concurrent.
+If the points $X$, $Y$, and~$Z$ are distinct and collinear, then the lines $(AA')$, $(BB')$, and $(CC')$ are concurrent.
 \end{thm}
 
 In this theorem, the points $X$, $Y$, and $Z$ 
@@ -450,33 +450,16 @@ Formulate the dual Pappus' theorem (see \ref{thm:pappus}).
 \end{thm}
 
 \begin{thm}{Exercise}\label{ex:dual-desargues-construction} 
-Solve the following construction problem
-\begin{enumerate}[(a)]
-\item\label{ex:dual-desargues-construction:desargues} using dual Desargues' theorem;
-\item\label{ex:dual-desargues-construction:pappus} using Pappus' theorem or its dual.
-\end{enumerate}
+Solve the following construction problem using dual Desargues' theorem, Pappus' theorem or its dual.
 \parbf{Problem.}
 Given two distinct parallel lines and a point off both, construct a third parallel line thru that point with a ruler only.
 \end{thm}
 
 \section{The polar and the pole}
 
-\begin{thm}{Exercise}\label{ex:dula-coordinates}
-Consider the Euclidean plane with $(x,y)$-coordinates; suppose that $O$ denotes the origin.
-Given a point $P\ne O$ with coordinates $(a,b)$ consider the line $p$
-given by the equation
-$a\cdot x+b\cdot y=1$.
-
-Show that the correspondence $P\mapsto p$ can be extended to a duality of the projective plane.
-
-Which line corresponds to $O$?
-
-Which point corresponds to the line  $a\cdot x\z+b\cdot y=0$?
-\end{thm}
-
 In this section, we describe a powerful trick that can be used in the constructions with a ruler.
 
-Assume $\Gamma$ is a circle in the Eulidean plane and $P\notin \Gamma$.
+Assume $\Gamma$ is a circle in the Euclidean plane and $P\notin \Gamma$.
 \begin{figure}[!ht]
 \centering
 \includegraphics{mppics/pic-290}
@@ -486,11 +469,11 @@ Suppose $Z$ and $Z'$ are the only points in the intersections
 $(XY)\cap(X'Y')$ and $(XY')\cap(X'Y)$.
 Consider the line $p=(ZZ')$.
 
+Compare this construction with the configuration in Exercise~\ref{ex:proj-cross-ratio=1}.
+
 \begin{thm}{Claim}\label{clm:polar}
 The constructed line $p=(ZZ')$ does not depend on the choice of lines $x$ and $y$.
-
 Moreover, 
-
 \begin{enumerate}[(a)]
 \item $P\leftrightarrow p$ can be extended to a duality such that any point $P$ on the circle $\Gamma$ corresponds to a line $p$ that is tangent to $\Gamma$ at~$P$.
 \item If $O$ is the center of $\Gamma$, then the inversion of $P$ across $\Gamma$ is the footpoint of $O$ on~$p$.
@@ -498,14 +481,14 @@ Moreover,
  
 \end{thm}
 
-We will not prove this claim, but the proof is not hard.
-If $P$ lies outside of $\Gamma$, it can be done by moving $P$ to infinity while keeping $\Gamma$ fixed as a set.
-If $P$ lies inside $\Gamma$, it can be done by moving $P$ to the center of $\Gamma$.
-The existence of corresponding projective transformations follows from the idea in Exercise~\ref{ex:cone}.
-
 The line $p$ is called the \index{polar}\emph{polar} of the point $P$ with respect to~$\Gamma$.
 
 The point $P$ is called the \index{pole}\emph{pole} of the line $p$ with respect to~$\Gamma$.
+
+We omit the proof, but it is indicated in \ref{ex:dula-coordinates}.
+A more geometric argument can go as follows.
+If $P$ lies outside of $\Gamma$, it can be done by moving $P$ to infinity while keeping $\Gamma$ fixed as a set and if $P$ lies inside $\Gamma$, it can be done by moving $P$ to the center of $\Gamma$;
+the existence of corresponding projective transformations follows from the idea in Exercise~\ref{ex:cone}.
 
 \begin{thm}{Exercise}\label{ex:revert}
 Reverse the described construction.
@@ -520,14 +503,27 @@ Show that the lines $(PV)$ and $(PW)$ are tangent to~$\Gamma$.
 Provide a ruler-only construction of the tangent lines to the given circle $\Gamma$ thru the given point $P$ outside of $\Gamma$.
 \end{thm}
 
-\begin{thm}{Exercise}\label{ex:concentric-circ}
-Assume two concentric circles $\Gamma$ and $\Gamma'$ are given.
-Construct the common center of $\Gamma$ and $\Gamma'$ using only a ruler.
-\end{thm}
-
 \begin{thm}{Exercise}\label{ex:proj-perp}
 Assume a line $\ell$ and a circle $\Gamma$ with its center $O$ are given.
 Suppose $O\notin \ell$.
 Construct a perpendicular from $O$ to $\ell$ using only a ruler.
 \end{thm}
 
+\begin{thm}{Exercise}\label{ex:concentric-circ}
+Assume two concentric circles $\Gamma$ and $\Gamma'$ are given.
+Construct the common center of $\Gamma$ and $\Gamma'$ using only a ruler.
+\end{thm}
+
+
+\begin{thm}{Exercise}\label{ex:dula-coordinates}
+Consider the Euclidean plane with $(x,y)$-coordinates; suppose that $O$ denotes the origin.
+Given a point $P\ne O$ with coordinates $(a,b)$ consider the line $p$
+given by the equation
+$a\cdot x+b\cdot y=1$.
+
+Show that the correspondence $P\mapsto p$ can be extended to a duality of the projective plane.
+
+Which line corresponds to $O$?
+
+Which point corresponds to the line  $a\cdot x\z+b\cdot y=0$?
+\end{thm}
