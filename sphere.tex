@@ -3,16 +3,16 @@
 
 Spherical geometry studies the surface of a unit sphere; it has applications in cartography, navigation, and astronomy.
 
-Spherical and hyperbolic geometry are close realtives.
-Compared to hyperbolic plane, sphere is easier to visualize and it helps to understand hyperbolic geometry as well.
-We will discuss several such aspects, but do not expec a complete treatment of spherical geometry.
+Spherical and hyperbolic geometry are close relatives.
+Compared to the hyperbolic plane, the sphere is easier to visualize and it helps to understand hyperbolic geometry as well.
+We will discuss several such aspects, but do not expect a complete treatment of spherical geometry.
 
 
 
 \section{The sphere}
 
 We work in Euclidean space \(\mathbb{R}^3\);
-its metric and planes as defined in \ref{sec:Euclidean space}.
+its metric and planes are defined in \ref{sec:Euclidean space}.
 Every such plane in  \(\mathbb{R}^3\) is isometric to the Euclidean plane --- this observation is going to play the key role.
 
 A \index{sphere}\emph{sphere} with center \( O \) and radius \( r \) is the set of all points in space that are at a distance \( r \) from \( O \).
@@ -26,7 +26,8 @@ Let \( A \) and \( B \) be two distinct, non-antipodal points on the unit sphere
 Then there is a unique great circle passing thru \( A \) and \( B \), which we denote by \( (AB)_s \).
 The shorter of the two arcs of \( (AB)_s \) with endpoints \( A \) and \( B \) will be denoted by \( [AB]_s \).
 The \index{distance!spherical}\index{spherical distance}\emph{spherical distance} between \( A \) and \( B \) (denoted briefly as \( AB_s \)) is defined as the absolute value of the angle measure \( \measuredangle AOB \), measured in the plane containing \( O \), \( A \), and \( B \).
-If $A$ and $B$ are antipodal, then \(AB_s\df\pi\).
+If $A$ and $B$ are antipodal, then \(AB_s\df\pi\);
+also set $AA_s\df0$.
 
 \begin{thm}{Exercise}\label{ex:spher-dist}
 Show that the spherical distance defines a metric on~$\Sigma$.
@@ -51,7 +52,7 @@ We will consider only the absolute values of angle measures, altho their signs c
 
 Assume \( \triangle_s ABC \) is nondegenerate; that is, its vertices do not lie on one great circle.
 A solid spherical triangle \( \solidtriangle_s ABC \) is defined as the set that includes the sides of \( \triangle_s ABC \) along with the region inside;
-that is, the intersection of three half-spheres:
+that is, the intersection of three closed half-spheres:
 the first bounded by \( (AB)_s \) and containing \( C \),
 the second bounded by \( (BC)_s \) and containing \( A \),
 and the third bounded by \( (CA)_s \) and containing \( B \).
@@ -118,7 +119,7 @@ Show that the defect of every spherical triangle is nonpositive.
 \end{thm}
 
 \begin{thm}{Exercise}\label{ex:spherical-dist}
-Given a point $A\in\Sigma$, denote $H_A\subset \Sigma$ the closed hemisphere centered at $A$.
+For each $A\in\Sigma$, let $H_A$ be the closed hemisphere centered at $A$.
 Show that $2\cdot AB_s=\area (H_B\setminus H_A)$ and use it to give another solution of \ref{ex:spher-dist}.
 
 \end{thm}
@@ -253,7 +254,7 @@ We also add $\infty$ to the space and assume that the center of inversion is map
 The space $\mathbb{R}^3$ with the point $\infty$ will be called \index{inversive!space}\emph{inversive space}.
 
 The inversion of space shares many properties with the inversion of the plane,
-which summarized in the following theorem.
+which are summarized in the following theorem.
 
 \begin{thm}{Theorem}\label{thm:inversion-3d}
 The inversion across the sphere has the following properties:
@@ -308,7 +309,7 @@ We assume that $\Sigma$, $\Pi$, $\Omega$, $O$, $S$, $N$ and $\xi_s$ are as in th
 
 \begin{thm}[!]{Exercise}\label{ex:stereographic-inversion}
 Show that the stereographic projections 
-$\xi_s\: \Sigma\to\Pi$ and $\xi^{-1}_s\: \Pi\to\Sigma$
+$\xi_s\: \Sigma\to\Pi\cup\{\infty\}$ and $\xi^{-1}_s\: \Pi\cup\{\infty\}\to\Sigma$
 are the restrictions to $\Sigma$ and $\Pi$, respectively, of the inversion across the sphere $\Upsilon$ with the center $S$ and radius~$\sqrt{2}$.
 
 Conclude that the stereographic projection preserves 
@@ -319,10 +320,11 @@ more precisely, the absolute value of the angle measure between arcs on the sphe
 }
 
 \begin{thm}{Exercise}\label{ex:great-circ}
-Let $\Sigma$, $\Pi$, and $\xi_s$ be a s above.
+Consider stereographic $\xi_s$, and let $\Sigma$, $\Pi$, $\Omega$ be as above.
 
 \begin{enumerate}[(a)]
-\item Show that for the stereographic $\xi_s\:\Sigma\to\Pi$ images of great circles are exactly the plane circlines containing a pair of opposite points of $\Omega$.
+\item Show that the stereographic images of great circles are exactly
+the plane circlines containing a pair of opposite points of $\Omega$.
 \item Given $\Omega$ and the stereographic images $P'$ and $Q'$ in $\Pi$ of two distinct non-antipodal points $P$ and $Q$, construct the image of $(PQ)_s$ with ruler and compass.
 \end{enumerate}
 
@@ -464,7 +466,7 @@ Observe that if we change $a$, $b$, and $c$ to $i\cdot a$, $i\cdot b$, and $i\cd
 then the first formula in \ref{eq:2pyth} transforms into the second one, and the other way around.
 
 This is not a coincidence.
-The same holds for all standard formulas: changing every distance $d$ to $i\cdot d$ turns a spherical formula into a hyperbolic formula; the angle measures must remain the same.
+The same holds for the standard identities of spherical trigonometry: changing every distance $d$ to $i\cdot d$ turns a spherical formula into a hyperbolic formula; the angle measures must remain the same.
 This magic substitution was found by Franz Taurinus \cite{taurinus}; we are not going to prove~it.
 
 \begin{thm}{Advanced exercise}\label{ex:taurinus}

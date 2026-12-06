@@ -1895,17 +1895,20 @@ and (2) the ideal point given by the pencil of lines $b\cdot x-a\cdot y=c$ (for 
 \setcounter{eqtn}{0}
 
 \parbf{\ref{ex:spher-dist}.}
-All conditions in \ref{def:metric-space} follow directly from the definiton except the triangle inequality:
-\[AC_s\le AB_s+BC_s.\]
+All conditions in \ref{def:metric-space} follow directly from the definition except the triangle inequality:
+\[AC_s\le AB_s+BC_s.\eqlbl{eq:s-trig-inq}\]
 
-We can assume that $\pi>AC_s>AB_s$.
-Indeed, if $AC_s=\pi$, then $B$ lies on a great semisercle with ends at $A$ and $C$ and inequality follows, and if $AC_s\le AB_s$, then there is nothing to prove.
+We can assume that $0<AB_s<AC_s<\pi$.
+Indeed, if $AC_s=\pi$, then $B$ lies on a great semicircle with ends at $A$ and $C$, and we have equality in \ref{eq:s-trig-inq}.
+Furthermore, if $AC_s\le AB_s$, then there is nothing to prove.
 
-Therefore we can choose a point $X\in [AC]$ such $|\measuredangle AOX|=|\measuredangle AOB|$.
+Therefore we can choose a point $X\in [AC]$ such that $|\measuredangle AOX|=|\measuredangle AOB|$.
+By \ref{ex:between}, $|\measuredangle AOX|+|\measuredangle XOC|\z=|\measuredangle AOC|$
+
 Choose $Y\in [OB)$ such that $OY=OX$.
+By $AY=AX$.
 By Euclidean triangle inequality $YC\ge XC$.
-By \ref{prop:angle-side}, $|\measuredangle YOC|\z\ge|\measuredangle XOC|$.
-By \ref{ex:between}, $|\measuredangle AOY|+|\measuredangle YOC|\z=|\measuredangle AOC|$, which proves the inequality.
+By \ref{prop:angle-side}, $|\measuredangle YOC|\z\ge|\measuredangle XOC|$, which implies \ref{eq:s-trig-inq}.
 
 \parbf{\ref{ex:defect-sphere}.}
 Apply \ref{lem:area-spher-triangle} and check the degenerate case.
@@ -1937,9 +1940,9 @@ Let $O$ be the center of $\Omega$.
 We can assume that $O\ne P'$, otherwise switch labels $P$ and $Q$.
 Let $R$ be the antipodal point of $P$.
 
-Construct inversion of $P'$ across $\Omega$ and refelect it in $O$;
-denote the resultting point by $R'$.
-Show and use that $R'$ is the steregraphic image of $R$.
+Invert $P'$ across $\Omega$ and reflect its image in $O$;
+denote the resulting point by $R'$.
+Show and use that $R'$ is the stereographic image of $R$.
 
 \parbf{\ref{ex:conform-sphere}.}
 Set $z=P'Q'$.
@@ -1954,7 +1957,7 @@ In the plane $\Lambda$, the map $Q\mapsto Q'$ is an inversion across the circle 
 
 This reduces the problem to Euclidean plane geometry.
 The remaining calculations in $\Lambda$ are similar to those in the proof of \ref{lem:conformal}
-(apply \ref{lem:inversion−sim} in the plane $SPQ$).
+(apply \ref{lem:inversion-sim} in the plane $SPQ$).
 
 \parbf{\ref{ex:cone}.}
 Consider the inversion of the base circle across a sphere with its center at the tip of the cone and apply \ref{thm:inversion-3d}.
