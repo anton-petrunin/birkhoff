@@ -844,7 +844,7 @@ Show and use that $[PQ]$ constructed in the following picture is the diameter of
 \includegraphics{mppics/pic-339}
 \end{Figure}
 
-If $M\in(AB)$ then apply the following construction and show that $[MM']$ is the diameter of the Apollonian circle.
+If $M\in(AB)$, then use the construction in the second picture and show that $[MM']$ is the diameter of the Apollonian circle.
 
 The construction is possible if $A$, $B$ and $M$ are distinct and $AM\ne BM$;
 explain why.
@@ -1743,10 +1743,10 @@ for $\triangle AA'C$ with $(BB')$.
 \setcounter{eqtn}{0}
 
 \parbf{\ref{ex:parallelogram-proj}.}
-Observe that extensions of the opposite sides of parallelogram intersect at different ideal points.
+Observe that extensions of the opposite sides of a parallelogram intersect at different ideal points.
 Show and use that the transformation maps the ideal line to itself.
 
-\parbf{\ref{ex:proj-cross-ratio}}; \textit{(a)}, apply \ref{prop:affine-linear}.
+\parbf{\ref{ex:proj-cross-ratio}}; \textit{(a)}. Apply \ref{prop:affine-linear}.
 
 \parit{(b)} Suppose $P_i=(x_i,y_i)$;
 show and use that 
@@ -1854,6 +1854,11 @@ Since $V\in p$, by \ref{clm:polar}, we get that $P\in v$;
 that is, $(PV)=v$.
 Hence the statement follows.
 
+\parbf{\ref{ex:proj-perp}.}
+Construct polar lines for two points on~$\ell$.
+Denote their intersection by $L$.
+Note that $\ell$ is polar to $L$ and therefore $(OL)\perp \ell$.
+
 \parbf{\ref{ex:concentric-circ}.}
 Choose a point $P$ outside of the larger circle.
 Construct the lines dual to $P$ for both circles.
@@ -1872,11 +1877,6 @@ Note that the line $(PZ)$ passes thru the common center.
 
 The center is the intersection of $(PZ)$ and another line constructed in the same way.
 
-\parbf{\ref{ex:proj-perp}.} 
-Construct polar lines for two points on~$\ell$.
-Denote their intersection by $L$.
-Note that $\ell$ is polar to $L$ and therefore $(OL)\perp \ell$.
-
 \parbf{\ref{ex:dula-coordinates}.}
 Assume $M=(a,b)$
 and the line $s$ is given by the equation $p\cdot x+q\cdot y=1$.
@@ -1894,15 +1894,30 @@ and (2) the ideal point given by the pencil of lines $b\cdot x-a\cdot y=c$ (for 
 \refstepcounter{chapter}
 \setcounter{eqtn}{0}
 
+\parbf{\ref{ex:spher-dist}.}
+All conditions in \ref{def:metric-space} follow directly from the definiton except the triangle inequality:
+\[AC_s\le AB_s+BC_s.\]
+
+We can assume that $\pi>AC_s>AB_s$.
+Indeed, if $AC_s=\pi$, then $B$ lies on a great semisercle with ends at $A$ and $C$ and inequality follows, and if $AC_s\le AB_s$, then there is nothing to prove.
+
+Therefore we can choose a point $X\in [AC]$ such $|\measuredangle AOX|=|\measuredangle AOB|$.
+Choose $Y\in [OB)$ such that $OY=OX$.
+By Euclidean triangle inequality $YC\ge XC$.
+By \ref{prop:angle-side}, $|\measuredangle YOC|\z\ge|\measuredangle XOC|$.
+By \ref{ex:between}, $|\measuredangle AOY|+|\measuredangle YOC|\z=|\measuredangle AOC|$, which proves the inequality.
+
 \parbf{\ref{ex:defect-sphere}.}
-Apply \ref{lem:area-spher-triangle}.
+Apply \ref{lem:area-spher-triangle} and check the degenerate case.
+
+\parbf{\ref{ex:spherical-dist}.}
+Show and use that
+\[H_C\setminus H_A\subset (H_B\setminus H_A)\cup (H_C\setminus H_B).\]
 
 \parbf{\ref{ex:s-medians}.}
-\textit{(\ref{ex:s-medians:a})}.
 Observe and use that 
 $OA'\z=OB'\z=OC'$.
 
-\parit{(\ref{ex:s-medians:b}).}
 Notice that the medians of the spherical triangle $ABC$
 map to the medians of the Euclidean triangle $A'B'C'$.
 It remains to apply \ref{thm:centroid} for $\triangle A'B'C'$.
@@ -1914,8 +1929,17 @@ Apply the reflection in the plane thru $O$, $N$, and $P$.
 Apply \ref{thm:inverse}\textit{\ref{thm:inverse:line}}
 and \ref{thm:inversion-3d}\textit{\ref{thm:inversion-3d:angle}}.
 
-\parbf{\ref{ex:great-circ}.}
+\parbf{\ref{ex:great-circ}}; \textit{(a).}
 Apply \ref{thm:inversion-3d}\textit{\ref{thm:inversion-3d:b}}.
+
+\parit{(b).}
+Let $O$ be the center of $\Omega$.
+We can assume that $O\ne P'$, otherwise switch labels $P$ and $Q$.
+Let $R$ be the antipodal point of $P$.
+
+Construct inversion of $P'$ across $\Omega$ and refelect it in $O$;
+denote the resultting point by $R'$.
+Show and use that $R'$ is the steregraphic image of $R$.
 
 \parbf{\ref{ex:conform-sphere}.}
 Set $z=P'Q'$.
@@ -1929,12 +1953,13 @@ Show that there is a plane $\Lambda$ passing thru $S$, $P$, $Q$, $P'$, and~$Q'$.
 In the plane $\Lambda$, the map $Q\mapsto Q'$ is an inversion across the circle $\Upsilon\cap \Lambda$.
 
 This reduces the problem to Euclidean plane geometry.
-The remaining calculations in $\Lambda$ are similar to those in the proof of \ref{lem:conformal}.
+The remaining calculations in $\Lambda$ are similar to those in the proof of \ref{lem:conformal}
+(apply \ref{lem:inversion−sim} in the plane $SPQ$).
 
 \parbf{\ref{ex:cone}.}
 Consider the inversion of the base circle across a sphere with its center at the tip of the cone and apply \ref{thm:inversion-3d}.
 
-
+\parit{Comment.} This obesrvation was already known by Apollonius of Perga.
 
 \parbf{\ref{ex:2(pi/4)=pi/3}.} 
 Apply the spherical Pythagorean theorem to show that

@@ -4798,7 +4798,7 @@ z.PP=whatever[z.S,z.P]=whatever[z.O,z.E];
 
 draw circle(z.O,z.N);
 %draw subpath (.3,1.7) of circle(z.S,z.E-z.S) dashed linedot;
-drawarrow ddline(z.S,z.N)(.2,.3);
+drawarrow ddline(z.S,z.N)(.2,.2);
 draw ddline(-z.E,z.E)(.2,.2);
 draw ddline(z.S,z.P)(0,.3);
 
