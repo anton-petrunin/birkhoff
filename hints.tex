@@ -432,7 +432,7 @@ $|\measuredangle AOX|\z+|\measuredangle XOB|=\pi$ and draw a conclusion.
 Assume $X$ and $A$ lie on the same side of~$\ell$.
 
 \begin{wrapfigure}{r}{27mm}
-\vskip-4mm
+\vskip-3mm
 \centering
 \includegraphics{mppics/pic-322}
 \end{wrapfigure}
@@ -665,14 +665,14 @@ Repeat the construction in \ref{ex:construction-perpendicular} twice.
 First, reuse the argument in \ref{ex:2-reflections}.
 Further, show that the composition of two indirect motions is direct and use that reflection across a line is indirect (see \ref{cor:reflection+angle}).
 
+\parbf{\ref{ex:parallel-angles}.}
+Apply Axiom~\ref{def:birkhoff-axioms:2b}, \ref{thm:parallel-2}, and \ref{ex:2a=0}.
+
 \begin{wrapfigure}[7]{r}{23mm}
 \vskip-4mm
 \centering
 \includegraphics{mppics/pic-333}
 \end{wrapfigure}
-
-\parbf{\ref{ex:parallel-angles}.}
-Apply Axiom~\ref{def:birkhoff-axioms:2b}, \ref{thm:parallel-2}, and \ref{ex:2a=0}.
 
 \parbf{\ref{ex:smililar+parallel}.}
 Since  $\ell\parallel (AC)$, it cannot cross $[AC]$.
@@ -1652,6 +1652,11 @@ Use it to prove the second statement.
 
 }
 
+\parbf{\ref{ex:circle=affine}.}
+Observe that $\alpha$ maps noncollinear triples of points to noncollinear ones.
+Therefore, $\alpha^{-1}$ maps collinear triples to collinear ones.
+It remains to apply \ref{ex:collinear=affine}.
+
 {
 
 \begin{wrapfigure}{r}{28mm}
@@ -1660,18 +1665,15 @@ Use it to prove the second statement.
 \includegraphics{mppics/pic-354}
 \end{wrapfigure}
 
-\parbf{\ref{ex:circle=affine}.}
-Observe that $\alpha$ maps noncollinear triples of points to noncollinear ones.
-Therefore, $\alpha^{-1}$ maps collinear triples to collinear ones.
-It remains to apply \ref{ex:collinear=affine}.
-
 \parbf{\ref{ex:midpoint-affine}.}
 It is sufficient to construct the midpoint of $[AB]$
 with a ruler and a parallel tool.
 
+}
+
 Guess the construction from the picture.
 
-}
+
 
 \parbf{\ref{ex:R-hom}.}
 Let $O$, $E$, $A$, and $B$ be the points with coordinates $(0,0)$, $(1,0)$, $(a,0)$, and $(b,0)$ respectively.
@@ -1900,14 +1902,13 @@ All conditions in \ref{def:metric-space} follow directly from the definition exc
 
 We can assume that $0<AB_s<AC_s<\pi$.
 Indeed, if $AC_s=\pi$, then $B$ lies on a great semicircle with ends at $A$ and $C$, and we have equality in \ref{eq:s-trig-inq}.
-Furthermore, if $AC_s\le AB_s$, then there is nothing to prove.
+Furthermore, if $A=B$ or $AC_s\le AB_s$, then there is nothing to prove.
 
 Therefore we can choose a point $X\in [AC]$ such that $|\measuredangle AOX|=|\measuredangle AOB|$.
-By \ref{ex:between}, $|\measuredangle AOX|+|\measuredangle XOC|\z=|\measuredangle AOC|$
+By \ref{ex:between}, $|\measuredangle AOX|+|\measuredangle XOC|\z=|\measuredangle AOC|$.
 
 Choose $Y\in [OB)$ such that $OY=OX$.
-By $AY=AX$.
-By Euclidean triangle inequality $YC\ge XC$.
+By SAS, $AY=AX$, so the triangle inequality gives $YC\ge AC-AY=XC$.
 By \ref{prop:angle-side}, $|\measuredangle YOC|\z\ge|\measuredangle XOC|$, which implies \ref{eq:s-trig-inq}.
 
 \parbf{\ref{ex:defect-sphere}.}
@@ -1962,13 +1963,11 @@ The remaining calculations in $\Lambda$ are similar to those in the proof of \re
 \parbf{\ref{ex:cone}.}
 Consider the inversion of the base circle across a sphere with its center at the tip of the cone and apply \ref{thm:inversion-3d}.
 
-\parit{Comment.} This obesrvation was already known by Apollonius of Perga.
+\parit{Comment.}
+This observation was already known to Apollonius of Perga.
 
 \parbf{\ref{ex:2(pi/4)=pi/3}.} 
-Apply the spherical Pythagorean theorem to show that
-$
-\cos AB_s\z=\tfrac12
-$,
+Apply the spherical Pythagorean theorem to show that $\cos AB_s\z=\tfrac12$,
 and conclude that $AB_s\z=\tfrac\pi3$.
 
 {
@@ -2012,6 +2011,21 @@ Consider the bijection $P\z\leftrightarrow \hat P$ of the h-plane with the absol
 Note that $\hat P\z\in [A_iB_i]$ if and only if $P\in\Gamma_i$.
 
 \parbf{\ref{ex:P<->hatP}.} Apply \ref{lem:P-hat-chord} and the definition of h-distance in \ref{sec:conformal-model}.
+
+\parbf{\ref{ex:righ-pentagon}+\ref{ex:h-reflection}.}
+Guess the solution form the pictures.
+
+\begin{Figure}
+\begin{minipage}{.49\textwidth}
+\centering
+\includegraphics{mppics/pic-361}
+\end{minipage}
+\hfill
+\begin{minipage}{.49\textwidth}
+\centering
+\includegraphics{mppics/pic-363}
+\end{minipage}
+\end{Figure}
 
 \parbf{\ref{ex:h-median}.} 
 The observation follows since the reflection across the perpendicular bisector of $[PQ]$ is a motion of the Euclidean plane and a motion of the h-plane as well.
@@ -2061,6 +2075,7 @@ Therefore $PQ=\cos\phi$ and
 
 \parbf{\ref{ex:klein-inradius}.} 
 Apply \ref{ex:klein-for-angle-parallelism} for $\phi=\tfrac\pi3$.
+(See also~\ref{thm:h-inradius}.)
 
 }
 

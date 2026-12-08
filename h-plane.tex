@@ -137,8 +137,6 @@ such that the h-angles at $A$, $B$, and $C$ are right and $AB_h=BC_h$.
 Find the optimal upper bound for~$AB_h$.
 \end{thm}
 
-\section{Inradius of an h-triangle}
-
 \begin{thm}{Theorem}\label{thm:h-inradius}
 The inradius of every nondegenerate h-triangle
 is less than $\tfrac12\cdot\ln3$.
@@ -146,6 +144,14 @@ is less than $\tfrac12\cdot\ln3$.
 
 \parit{Proof.}
 Let $I$ and $r$ be the h-incenter and h-inradius of $\triangle_hXYZ$.
+
+{
+
+\begin{wrapfigure}{o}{44mm}
+\centering
+\vskip-3mm
+\includegraphics{mppics/pic-210}
+\end{wrapfigure}
 
 Note that the h-angles 
 $XIY$, 
@@ -162,25 +168,21 @@ and we can assume that
 $\measuredangle_hXIY\ge\tfrac23\cdot\pi$;
 if not, relabel $X$, $Y$, and~$Z$.
 
-{
-
-\begin{wrapfigure}{o}{44mm}
-\centering
-\vskip-0mm
-\includegraphics{mppics/pic-210}
-\end{wrapfigure}
+}
 
 Since $r$ is the h-distance from $I$ to $(XY)_h$,
 Proposition~\ref{prop:angle-parallelism} implies that
 \begin{align*}r&<\tfrac12\cdot\ln \tfrac{1+\cos\frac\pi3}{1-\cos\frac\pi3}=
-\\
-&=\tfrac12\cdot\ln\frac{1+\tfrac12}{1-\tfrac12}=
-\\
-&=\tfrac12\cdot\ln 3.
+\tfrac12\cdot\ln\frac{1+\tfrac12}{1-\tfrac12}=\tfrac12\cdot\ln 3.
 \end{align*}
 \qedsf
 
-}
+
+One can consider a so-called \index{triangle!ideal triangle}\emph{ideal triangle};
+with sides formed by h-lines determined by three distinct h-lines with ideal points $A$, $B$ and $C$, called it \emph{vertices}.
+Since vertices are not in the h-pane, ideal triangle is not an h-triangle.
+Nevertheless, we can define its incircle, and
+applying the argument above one can see that its inradius is exactly $\tfrac12\cdot\ln 3$.
 
 \section{Hyperbolic triangles}
 

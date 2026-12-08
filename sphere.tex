@@ -22,15 +22,16 @@ A \index{great circle}\emph{great circle} of \(\Sigma\) is the intersection of a
 In spherical geometry, great circles serve as the analog of lines, even tho they do not satisfy Definition~\ref{def:line}.
 A great circle divides the sphere into two \index{half-sphere}\emph{half-spheres}, analogous to half-planes in Euclidean geometry.
 
-Let \( A \) and \( B \) be two distinct, non-antipodal points on the unit sphere.
+Let \( A \) and \( B \) be two distinct, non-antipodal points on \(\Sigma\).
 Then there is a unique great circle passing thru \( A \) and \( B \), which we denote by \( (AB)_s \).
 The shorter of the two arcs of \( (AB)_s \) with endpoints \( A \) and \( B \) will be denoted by \( [AB]_s \).
-The \index{distance!spherical}\index{spherical distance}\emph{spherical distance} between \( A \) and \( B \) (denoted briefly as \( AB_s \)) is defined as the absolute value of the angle measure \( \measuredangle AOB \), measured in the plane containing \( O \), \( A \), and \( B \).
-If $A$ and $B$ are antipodal, then \(AB_s\df\pi\);
-also set $AA_s\df0$.
+The \index{distance!spherical}\index{spherical distance}\emph{spherical distance} between \( A \) and \( B \) (denoted briefly as \( AB_s \)) is defined as \(| \measuredangle AOB|\); the angle measured in a plane containing \( O \), \( A \), and \( B \).
+If $A$ and $B$ are antipodal, then \(AB_s\df\pi\).
 
 \begin{thm}{Exercise}\label{ex:spher-dist}
 Show that the spherical distance defines a metric on~$\Sigma$.
+
+Moreover, if $AB_s+BC_s=AC_s$ for distinct non-antipodal points $A$ and $C$, then $B\in [AC]_s$.
 \end{thm}
 
 Note that each great circle is a circle of radius \( \tfrac{\pi}{2} \) on $\Sigma$.
@@ -145,23 +146,23 @@ the north pole $N\z=(0,0,1)$ of~$\Sigma$.
 The northern half-sphere of $\Sigma$
 is the subset of points $(x,y,z)\z\in \Sigma$ such that $z>0$; it will be denoted by~$\Sigma^+$.
 
-{
 
-\begin{wrapfigure}{o}{40mm}
-\centering
-\vskip-7mm
-\includegraphics{mppics/pic-254}
-\end{wrapfigure}
+
 
 Given a point $P\in \Sigma^+$, consider the half-line $[OP)$. 
 Suppose that $P'$ denotes the intersection of $[OP)$ and~$\Pi^+$.
-If $P=(x,y,z)$, then $P'=(\tfrac xz,\tfrac yz,1)$.
+If $P\z=(x,y,z)$, then $P'\z=(\tfrac xz,\tfrac yz,1)$.
 It follows that $P\leftrightarrow P'$ is a bijection between $\Sigma^+$ and~$\Pi^+$.
 
-}
+\begin{wrapfigure}[6]{o}{40mm}
+\centering
+\vskip-0mm
+\includegraphics{mppics/pic-254}
+\end{wrapfigure}
 
 The described bijection $\Sigma^+\leftrightarrow \Pi^+$ is called the \index{central projection}\emph{central projection} of 
 the half-sphere~$\Sigma^+$.
+
 
 The central projection sends nonempty intersections of the great circles with $\Sigma^+$ to the lines in~$\Pi^+$.
 This follows since the great circles are intersections of $\Sigma$ with planes passing thru the origin,
@@ -245,7 +246,7 @@ The inversion across a sphere is defined the same way as the inversion across a 
 
 Formally, let $\Sigma$ be the sphere with center $O$ and radius~$r$.
 The \index{inversion!inversion across a sphere}\emph{inversion} across $\Sigma$ of a point $P$ is the point $P'\in[OP)$ such that
-$$OP\cdot OP'=r^2.$$
+$OP\cdot OP'=r^2$.
 In this case, the sphere $\Sigma$  will be called the 
 \index{inversion!sphere of inversion}\emph{sphere of inversion},
 and its center is called the \index{inversion!center of inversion}\emph{center of inversion}.
@@ -310,7 +311,7 @@ We assume that $\Sigma$, $\Pi$, $\Omega$, $O$, $S$, $N$ and $\xi_s$ are as in th
 \begin{thm}[!]{Exercise}\label{ex:stereographic-inversion}
 Show that the stereographic projections 
 $\xi_s\: \Sigma\to\Pi\cup\{\infty\}$ and $\xi^{-1}_s\: \Pi\cup\{\infty\}\to\Sigma$
-are the restrictions to $\Sigma$ and $\Pi$, respectively, of the inversion across the sphere $\Upsilon$ with the center $S$ and radius~$\sqrt{2}$.
+are the restrictions to $\Sigma$ and $\Pi\cup\{\infty\}$, respectively, of the inversion across the sphere $\Upsilon$ with the center $S$ and radius~$\sqrt{2}$.
 
 Conclude that the stereographic projection preserves 
 the angles between arcs;
@@ -320,7 +321,7 @@ more precisely, the absolute value of the angle measure between arcs on the sphe
 }
 
 \begin{thm}{Exercise}\label{ex:great-circ}
-Consider stereographic $\xi_s$, and let $\Sigma$, $\Pi$, $\Omega$ be as above.
+Consider stereographic projection $\xi_s$, and let $\Sigma$, $\Pi$, $\Omega$ be as above.
 
 \begin{enumerate}[(a)]
 \item Show that the stereographic images of great circles are exactly

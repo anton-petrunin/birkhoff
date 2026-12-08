@@ -852,9 +852,9 @@ beginfig(354)
 u:=1cm;
 
 z.M=origin;
-z.A=(-1,-.2)*u;
+z.A=(-1,-.1)*u;
 z.B=-z.A;
-z.X=(.3,.7)*u;
+z.X=(.3,.5)*u;
 z.Y=-z.X;
 
 draw z.A--z.B penbold;
@@ -1052,6 +1052,34 @@ dOt z.A,z.B,z.C,z.AA,z.BB,z.CC;
 
 endfig;
 
+beginfig(361)
+save u,k;
+u:=1.2cm;
+k:=.7;
+path p[];
+
+z.o=origin;
+z.a1=(0,1)*u;
+z.a2=z.a1 rotated 72;
+z.a3=z.a1 rotated 144;
+z.a4=z.a1 rotated -144;
+z.a5=z.a1 rotated -72;
+
+p1=z.a1--z.a3--z.a5--z.a2--z.a4--cycle;
+
+p2=circle(.5*z.a1,.5*z.a1);
+p3=z.a2--.5[z.a2,z.a5];
+
+z.r=cross(p2,p3);
+
+draw p1;
+draw circle(z.o,z.r);
+draw ddline(z.a1,z.r)(.2,.6);
+dOt z.o,z.r;
+
+
+endfig;
+
 beginfig(362)
 save u,k;
 u:=.8cm;
@@ -1080,6 +1108,38 @@ dOt z.P,z.Q;
 label.llft (btex $P$ etex, z.P);
 label.lrt (btex $Q$ etex, z.Q);
 label.urt (btex $\phi$ etex, z.P+(7,1));
+endfig;
+
+beginfig(363)
+save u,k;
+u:=1cm;
+k:=.7;
+path p[];
+
+z.o=origin;
+z.r=(1,0)*u;
+z.V=z.r rotated 45;
+z.VV=z.r rotated 110;
+z.W=z.r rotated -30;
+z.WW=z.r rotated -100;
+
+z.A=whatever[z.V,z.WW]=whatever[z.VV,z.W];
+z.X=.3[z.V,z.VV];
+z.XX= whatever[z.X,z.A]=whatever[z.W,z.WW];
+
+p1=circle(z.o,z.r);
+draw ddline(z.X,z.XX)(.3,.3);
+draw ddline(z.V,z.VV)(.2,.2);
+draw ddline(z.W,z.VV)(.2,.2);
+draw ddline(z.V,z.WW)(.2,.2);
+draw ddline(z.W,z.WW)(.2,.2);
+draw p1;
+
+dOt z.A,z.X,z.XX;
+
+whitelabel.lft (btex $A$ etex, z.A);
+whitelabel.lft (btex $X$ etex, z.X);
+whitelabel.lft (btex $X'$ etex, z.XX);
 endfig;
 
 beginfig(364)

@@ -3693,7 +3693,7 @@ draw z.I--z.Z;
 dOt z.I,z.X,z.Y,z.Z;
 
 label.bot (btex $I$ etex, z.I);
-label.llft (btex $X$ etex, z.X);
+label.lft (btex $X$ etex, z.X);
 label.rt (btex $Y$ etex, z.Y);
 label.top (btex $Z$ etex, z.Z);
 
