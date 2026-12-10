@@ -669,7 +669,7 @@ Further, show that the composition of two indirect motions is direct and use tha
 Apply Axiom~\ref{def:birkhoff-axioms:2b}, \ref{thm:parallel-2}, and \ref{ex:2a=0}.
 
 \begin{wrapfigure}[7]{r}{23mm}
-\vskip-4mm
+\vskip-5mm
 \centering
 \includegraphics{mppics/pic-333}
 \end{wrapfigure}
@@ -839,12 +839,12 @@ Show and use that $[PQ]$ constructed in the following picture is the diameter of
 \includegraphics{mppics/pic-335}
 \end{Figure}
 
+If $M\in(AB)$, then use the construction in the second picture and show that $[MM']$ is the diameter of the Apollonian circle.
+
 \begin{Figure}
 \centering
 \includegraphics{mppics/pic-339}
 \end{Figure}
-
-If $M\in(AB)$, then use the construction in the second picture and show that $[MM']$ is the diameter of the Apollonian circle.
 
 The construction is possible if $A$, $B$ and $M$ are distinct and $AM\ne BM$;
 explain why.
@@ -1481,15 +1481,15 @@ hold when $0<a<\tfrac12$.
 \parbf{\ref{ex:h-perp-unique}.} 
 Spell out the meaning of the terms ``perpendicular'' and ``h-line'' and then apply \ref{ex:construction-perp-clines}.
 
+\parbf{\ref{ex:h-circle=circle}.}
+Choose three distinct h-points on a Euclidean line that does not pass thru the center of the absolute.
+Apply~\ref{lem:h-circle=circle}.
+
 \begin{wrapfigure}[9]{r}{34mm}
 \vskip-0mm
 \centering
 \includegraphics{mppics/pic-350}
 \end{wrapfigure}
-
-\parbf{\ref{ex:h-circle=circle}.}
-Choose three distinct h-points on a Euclidean line that does not pass thru the center of the absolute.
-Apply~\ref{lem:h-circle=circle}.
 
 \parbf{\ref{ex:3-h-lines}.}
 Choose the required h-lines from the picture.
@@ -1660,7 +1660,7 @@ It remains to apply \ref{ex:collinear=affine}.
 {
 
 \begin{wrapfigure}{r}{28mm}
-\vskip-8mm
+\vskip-9mm
 \centering
 \includegraphics{mppics/pic-354}
 \end{wrapfigure}
@@ -1861,21 +1861,22 @@ Construct polar lines for two points on~$\ell$.
 Denote their intersection by $L$.
 Note that $\ell$ is polar to $L$ and therefore $(OL)\perp \ell$.
 
+\columnbreak%???
+
 \parbf{\ref{ex:concentric-circ}.}
 Choose a point $P$ outside of the larger circle.
 Construct the lines dual to $P$ for both circles.
-Note that these two lines are parallel. 
+Note that these two lines are parallel.
+
+\begin{wrapfigure}{r}{32mm}
+\vskip-2mm
+\centering
+\includegraphics{mppics/pic-370}
+\end{wrapfigure}
 
 Assume that the lines intersect the bigger circle at two pairs of points $X$, $X'$ and $Y$, $Y'$.
 Let $Z\z\in (XY)\cap (X'Y')$.
 Note that the line $(PZ)$ passes thru the common center.
-
-\begin{Figure}
-\vskip-0mm
-\centering
-\includegraphics{mppics/pic-370}
-\vskip-6mm
-\end{Figure}
 
 The center is the intersection of $(PZ)$ and another line constructed in the same way.
 
@@ -1910,6 +1911,8 @@ By \ref{ex:between}, $|\measuredangle AOX|+|\measuredangle XOC|\z=|\measuredangl
 Choose $Y\in [OB)$ such that $OY=OX$.
 By SAS, $AY=AX$, so the triangle inequality gives $YC\ge AC-AY=XC$.
 By \ref{prop:angle-side}, $|\measuredangle YOC|\z\ge|\measuredangle XOC|$, which implies \ref{eq:s-trig-inq}.
+
+For the last part, check the equality case.
 
 \parbf{\ref{ex:defect-sphere}.}
 Apply \ref{lem:area-spher-triangle} and check the degenerate case.
@@ -1988,6 +1991,9 @@ Due to the symmetry of this tessellation, it follows that $[AB]_s$ occupies $\tf
 \parbf{\ref{ex:taurinus}.}
 Use Euler's formula (\ref{sec:Euler's formula}) to show that $\sin(i\cdot x)=i\cdot\sinh x$ and apply it.
 You should get the following answers:
+
+\columnbreak%???
+
 \[\cosh c=\cosh a \cdot \cosh b-\sinh a\cdot \sinh b\cdot \cos\gamma,\]
 \[\cos \gamma=-\cos \alpha \cdot \cos \beta+\sin \alpha\cdot \sin \beta \cdot \cosh c,\]
 \[\frac{\sin \alpha}{\sinh a}=\frac{\sin \beta}{\sinh b}=\frac{\sin \gamma}{\sinh c}.\]
@@ -2012,33 +2018,22 @@ Note that $\hat P\z\in [A_iB_i]$ if and only if $P\in\Gamma_i$.
 
 \parbf{\ref{ex:P<->hatP}.} Apply \ref{lem:P-hat-chord} and the definition of h-distance in \ref{sec:conformal-model}.
 
-\parbf{\ref{ex:righ-pentagon}+\ref{ex:h-reflection}.}
-Guess the solution form the pictures.
+{
 
-\begin{Figure}
-\begin{minipage}{.49\textwidth}
+\begin{wrapfigure}{r}{27mm}
+\vskip-7mm
 \centering
-\includegraphics{mppics/pic-361}
-\end{minipage}
-\hfill
-\begin{minipage}{.49\textwidth}
-\centering
-\includegraphics{mppics/pic-363}
-\end{minipage}
-\end{Figure}
+\includegraphics{mppics/pic-360}
+\end{wrapfigure}
 
 \parbf{\ref{ex:h-median}.} 
 The observation follows since the reflection across the perpendicular bisector of $[PQ]$ is a motion of the Euclidean plane and a motion of the h-plane as well.
 
+}
 We can assume that the center of the circumcircle coincides with the center of the absolute.
 In this case, the h-medians of the triangle coincide with the Euclidean medians.
 It remains to apply \ref{thm:centroid}.
 
-\begin{Figure}
-\centering
-\vskip-0mm
-\includegraphics{mppics/pic-360}
-\end{Figure}
 
 \parbf{\ref{ex:h-altitudes}.} 
 Use the projective model.
@@ -2058,12 +2053,28 @@ If the extension of $m$ is passing thru $Z$, then the inversion across $\Gamma$ 
 Consequently, $\hat m$ maps to itself.
 Hence the result.
 
+\parbf{\ref{ex:righ-pentagon}+\ref{ex:h-reflection}.}
+Guess both solutions from the pictures.
+
+\vskip-3mm
+\begin{Figure}
+\begin{minipage}{.49\textwidth}
+\centering
+\includegraphics{mppics/pic-361}
+\end{minipage}
+\hfill
+\begin{minipage}{.49\textwidth}
+\centering
+\includegraphics{mppics/pic-363}
+\end{minipage}
+\end{Figure}
+
 \parbf{\ref{ex:klein-for-angle-parallelism}.}
 Let $Q$ be the footpoint of $P$ on the line and $\phi$ be the angle of parallelism. 
 
 {
 
-\begin{wrapfigure}{r}{28mm}
+\begin{wrapfigure}{r}{26mm}
 \vskip-2mm
 \centering
 \includegraphics{mppics/pic-362}
@@ -2149,10 +2160,7 @@ To do this, move $H$ to the center of the absolute and apply \ref{obs:h-p-perp},
 \parbf{\ref{ex:|zw|}.} Use that $|z|^2=z\cdot \bar z$ and $\bar z\cdot \bar u=\overline{z\cdot u}$.
 
 \parbf{\ref{ex:ptolemy}.}
-Choose a quadrangle $ABCD$.
-Assume that $0$, $u$, $v$, and $w$ are complex coordinates of $A$, $B$, $C$, and $D$ respectively.
-Rewrite Ptolemy's inequality using $u$, $v$, and $w$.
-Deduce this inequality from the provided identity and the triangle inequality.
+Place vertex $A$ of $\square ABCD$ at the origin and let $u$, $v$, and $w$ are complex coordinates of $B$, $C$, and $D$.
 
 
 \parbf{\ref{ex:3-sum-C}.} 
@@ -2182,36 +2190,24 @@ $\frac{OV}{OE}=\frac{OZ}{OW}=|v|$.
 \parbf{\ref{ex:real-cross-ratio}.}
 Note that 
 \begin{align*}
-&\qquad\arg\frac{(v-u)\cdot(z-w)}{(v-w)\cdot(z-u)}\equiv
+&\qquad\arg\frac{(a-b)\cdot(c-d)}{(a-d)\cdot(c-b)}\equiv
 \\
 &\equiv
-\arg\frac{v-u}{z-u}
+\arg\frac{a-b}{c-b}
 +
-\arg\frac{z-w}{v-w}=
+\arg\frac{c-d}{a-d}=
 \\
-&= \measuredangle ZUV+\measuredangle VWZ.
+&= \measuredangle CBA+\measuredangle ADC.
 \end{align*}
 
-The statement follows since the value $\tfrac{(v-u)\cdot(z-w)}{(v-w)\cdot(z-u)}$ is real if and only if 
-\[2\cdot\arg\frac{(v-u)\cdot(z-w)}{(v-w)\cdot(z-u)}\equiv0.\]
+The statement follows since the value $\tfrac{(a-b)\cdot(c-d)}{(a-d)\cdot(c-b)}$ is real if and only if
+\[2\cdot\arg\frac{(a-b)\cdot(c-d)}{(a-d)\cdot(c-b)}\equiv0.\]
 
 \parbf{\ref{ex:3-squares}.}
 We can choose the complex coordinates so that the points $O$, $E$, $A$, $B$, and $C$ have coordinates
 $0$, $1$, $1+i$, $2+i$, and $3+i$ respectively.
-Set $\measuredangle EOA=\alpha$, $\measuredangle EOB=\beta$, and $\measuredangle EOC\z=\gamma$.
-Note that
-\begin{align*}
-&\ \ \ \ \alpha+\beta+\gamma\equiv
-\\
-&\equiv\arg(1+i)+\arg(2+i)+\arg(3+i)\equiv
-\\
-&\equiv\arg[(1+i)\cdot(2+i)\cdot(3+i)]\equiv
-\\
-&\equiv\arg [10\cdot i]=
-\\
-&=\tfrac\pi2.
-\end{align*}
-Note that these three angles are acute and conclude that $\alpha+\beta+\gamma=\tfrac\pi2$.
+
+Find the product $(1+i)\cdot(2+i)\cdot(3+i)$ and iterpritate its argument using $\measuredangle EOA=\alpha$, $\measuredangle EOB=\beta$, and $\measuredangle EOC\z=\gamma$.
 
 \parbf{\ref{ex:6-circles}.}
 The identity can be verified by straightforward computations.
@@ -2220,6 +2216,9 @@ By \ref{thm:inscribed-quadrangle-C}, five out of the six cross-ratios in this id
 Consequently, the sixth cross-ratio must also be real.
 It remains to apply the theorem again.
 
+\parit{Comment.}
+This is \textit{Miquel's six circle theorem}.
+
 \parbf{\ref{ex:4-sim}.}
 Use \ref{thm:signs-of-triug} and \ref{cor:half-plane} to show that $\angle UAB$, $\angle BVA$, and $\angle ABW$ have the same sign.
 By SAS, we have
@@ -2227,7 +2226,11 @@ By SAS, we have
 and
 \[\measuredangle UAB=\measuredangle BVA=\measuredangle ABW.\]
 The latter means that 
-\[|\frac{u-a}{b-a}|=|\frac{b-v}{a-v}|=|\frac{a-b}{w-b}|,\]
+\[\left|\frac{u-a}{b-a}\right|
+=
+\left|\frac{b-v}{a-v}\right|
+=
+\left|\frac{w-b}{a-b}\right|,\]
 and
 \[\arg\frac{b-a}{u-a}=\arg\frac{a-v}{b-v}=\arg\frac{a-b}{w-b}.\]
 It implies the first two equalities in 
@@ -2241,26 +2244,6 @@ To prove \textit{(b)}, rewrite \ref{eq:4fractions} using angles and distances be
 Show that the inverse of each elementary transformation is elementary
 and use \ref{prop:mob-comp}.
 
-\parbf{\ref{ex:3-point-Mob}.}
-The fractional linear transformation
-\[f(z)=\frac{(z_1-z_\infty)\cdot(z-z_0)}{(z_1-z_0)\cdot(z-z_\infty)}\]
-meets the conditions.
-
-To show the uniqueness, assume there is another fractional linear transformation
-$g(z)$ that meets the conditions.
-Then the composition
-$h=g\circ f^{-1}$ 
-is a fractional linear transformation; set
-$h(z)=\tfrac{a\cdot z+b}{c\cdot z+d}$.
-
-Note that $h(\infty)=\infty$;
-therefore, $c=0$.
-Furthermore, $h(0)=0$ implies $b=0$.
-Finally, since $h(1)=1$, we get that $\tfrac ad=1$.
-Therefore, $h$ is the \index{identity map}\emph{identity};
-that is, $h(z)=z$ for any~$z$.
-It follows that $g=f$.
-
 \parbf{\ref{ex:inversion-Mob}.}
 Let $Z'$ be the inverse of the point $Z$.
 Assume that the circle of the inversion has center $W$ and radius~$r$.
@@ -2272,6 +2255,26 @@ It follows that $(\bar z'-\bar w)\cdot ( z- w)= r^2$.
 Equivalently,
 \[z'=\overline{\left(\frac{\bar w\cdot z+[r^2-|w|^2]}{z- w}\right)}.\]
 
+\parbf{\ref{ex:3-point-Mob}.}
+First map $z_\infty$ to $\infty$ by $z\mapsto \tfrac1{z-z_\infty}$.
+After that apply tranlation and multiplocation to map $z_0$ to $0$ and $z_1$ to $1$.
+The resultiong fractional linear transformation can be also guessed directly:
+\[f(z)=\frac{(z_1-z_\infty)\cdot(z-z_0)}{(z_1-z_0)\cdot(z-z_\infty)}.\]
+
+To show the uniqueness, assume there is another fractional linear transformation
+$g(z)$ that meets the conditions.
+Then the composition
+$h=g\circ f^{-1}$
+is a fractional linear transformation; set
+$h(z)=\tfrac{a\cdot z+b}{c\cdot z+d}$.
+
+Note that $h(\infty)=\infty$;
+therefore, $c=0$.
+Furthermore, $h(0)=0$ implies $b=0$.
+Finally, since $h(1)=1$, we get that $\tfrac ad=1$.
+Therefore, $h$ is the \index{identity map}\emph{identity};
+that is, $h(z)=z$ for any~$z$.
+It follows that $g=f$.
  
 \parbf{\ref{ex:C-cross-ratio}.}
 Check the statement for each elementary transformation.
@@ -2294,7 +2297,7 @@ Argue as in the proof of Lemma~\ref{lem:cosh}.
 The second part follows since the function $x\mapsto \tanh(\tfrac12\cdot x)$ is increasing.
 
 \parbf{\ref{ex:schwarz}.}
-Apply Schwarz--Pick theorem for a function $f$ such that $f(0)\z=0$ and then apply \ref{lem:O-h-dist}.
+Apply Schwarz--Pick theorem for a function $f$ such that $f(0)\z=0$ and then use \ref{lem:O-h-dist}.
 
 %\subsection*{Chapter~\ref{chap:car}}
 \refstepcounter{chapter}
@@ -2476,14 +2479,14 @@ Show that among elementary sets
 only one-point sets can be subsets of a circle.
 It remains to note that any circle contains an infinite number of points.
 
-\parbf{\ref{ex:two-parallelograms}.}
-Suppose that $E$ denotes the point of intersection of the lines $(BC)$ and~$(C'D')$.
-
-\begin{wrapfigure}[7]{r}{28mm}
-\vskip-2mm
+\begin{wrapfigure}{r}{28mm}
+\vskip-6mm
 \centering
 \includegraphics{mppics/pic-372}
 \end{wrapfigure}
+
+\parbf{\ref{ex:two-parallelograms}.}
+Suppose that $E$ denotes the point of intersection of the lines $(BC)$ and~$(C'D')$.
 
 Use \ref{prop:area-parallelogram} to prove that the following solid parallelograms have the same area:
 $\solidsquare ABCD$, $\solidsquare AB'ED$, and $\solidsquare AB'C'D'$.

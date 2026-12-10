@@ -83,6 +83,8 @@ mppics/pic-262.mps
 mppics/pic-296.mps
 mppics/pic-328.mps
 mppics/pic-360.mps
+mppics/pic-361.mps
+mppics/pic-363.mps
 mppics/pic-54.mps
 mppics/pic-86.mps
 mppics/pic-102.mps

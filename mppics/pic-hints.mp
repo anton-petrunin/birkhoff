@@ -1020,7 +1020,7 @@ endfig;
 
 beginfig(360)
 save u,k;
-u:=1.2cm;
+u:=.8cm;
 k:=.7;
 
 z.O=origin;
@@ -1054,8 +1054,8 @@ endfig;
 
 beginfig(361)
 save u,k;
-u:=1.2cm;
-k:=.7;
+u:=1cm;
+k:=.85;
 path p[];
 
 z.o=origin;
@@ -1113,7 +1113,7 @@ endfig;
 beginfig(363)
 save u,k;
 u:=1cm;
-k:=.7;
+k:=.6;
 path p[];
 
 z.o=origin;
