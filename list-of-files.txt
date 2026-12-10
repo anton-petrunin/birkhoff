@@ -256,3 +256,12 @@ mppics/pic-448.mps
 mppics/pic-449.mps
 mppics/pic-251.mps
 mppics/pic-1114.mps
+mppics/pic-31.mps
+mppics/pic-33.mps
+mppics/pic-127.mps
+mppics/pic-135.mps
+mppics/pic-137.mps
+mppics/pic-145.mps
+mppics/pic-156.mps
+mppics/pic-339.mps
+mppics/pic-347.mps

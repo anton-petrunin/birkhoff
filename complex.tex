@@ -227,7 +227,7 @@ for every triangle $ZVW$ in the Euclidean plane.
 
 \begin{thm}{Exercise}\label{ex:C-sim}
 Suppose that points $O$, $E$, $V$, $W$, and $Z$ have complex coordinates $0$, $1$, $v$, $w$, and $z=v\cdot w$ respectively.
-Assume that $V\ne O$ and $V\ne E$.
+Assume that $V\ne O$, $V\ne E$, and $W\ne O$.
 Show that 
 \[\triangle OEV\sim \triangle OWZ.\]
 
@@ -512,17 +512,20 @@ Let $u$, $v$, $w$, and $z$ be four distinct complex numbers.
 Recall that 
 the complex number
 $$
-\frac{(u-w)\cdot(v-z)}{(v-w)\cdot(u-z)}$$
+\frac{(u-w)\cdot(v-z)}{(v-w)\cdot(u-z)}
+\eqlbl{eq:cross-ratio-C}$$
 is called the \index{cross-ratio!complex cross-ratio}\emph{complex cross-ratio} of $u$, $v$, $w$, and $z$; 
 it is denoted by $(u,v;w,z)$.
 
-If one of the numbers $u$, $v$, $w$, $z$ is $\infty$, 
-then the complex cross-ratio has to be defined by taking the appropriate limit; in other words, we assume that $\frac\infty\infty=1$.
+The cross-ratio extends by naturally to any quadruple in $\hat{\mathbb{C}}$, provided no three of its entries coincide.
+On practical level, in the righ-hand side of \ref{eq:cross-ratio-C} we can use $\tfrac1\infty=0$, $\tfrac10=\infty$, and $\frac\infty\infty=1$.
 For example,
-$$(u, v; w, \infty)=\frac{(u-w)}{(v-w)}.$$
-
-(Note that $f$ in \ref{ex:3-point-Mob} can be defined by $f\:w\mapsto (w, z_1; z_0, z_\infty)$.)
-
+$$(z,v;w,z)=\infty,
+\quad
+(u,w;w,z)=0,
+\quad\text{and}\quad
+(u, v; w, \infty)=\frac{(u-w)}{(v-w)}.$$
+Note that in \ref{ex:3-point-Mob} can be take $f(w)=(w, z_1; z_0, z_\infty)$.
 
 Assume that $U$, $V$, $W$, and  $Z$ are the points with complex coordinates  
 $u$, $v$, $w$, and $z$ respectively.
