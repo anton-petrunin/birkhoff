@@ -2347,6 +2347,9 @@ It remains to solve for $\frac{AC}{AB}$.
 
 {
 
+(Alternatively, apply Ptolemy's identity (\ref{ptolemy-id})
+to four consecutive vertices.)
+
 \begin{wrapfigure}[7]{r}{27mm}
 \vskip-8mm
 \centering
@@ -2366,7 +2369,7 @@ It remains to modify the construction in \ref{ex:midpoint-affine}.
 \parbf{\ref{ex:equilateral triangle}.}
 Choose a coordinate system so that the given vertices are $(0,0)$ and $(1,0)$.
 Show that the remaining vertex is $(\tfrac12,\pm\tfrac{\sqrt{3}}2)$.
-Observe that it is an irrational point; apply \ref{thm:set-square-constructible-numbers}.%
+Observe that it is not a rational point; apply \ref{thm:set-square-constructible-numbers}.%
 \footnote{It is okay to use that $\sqrt{3}$ is irrational without proving it.
 But let us explain why it is true. 
 Assume the contrary; that is, $\tfrac mn=\sqrt{3}$ for integers $m$ and $n$.
@@ -2381,6 +2384,16 @@ Assume that one can construct a bisector of $\angle AOB$, where $A=(1,0)$, $O=(0
 Let $D$ be the point of intersection of the bisector with the line $(AB)$.
 Use \ref{lem:bisect-ratio} to show that $D$ is irrational.
 Apply \ref{thm:set-square-constructible-numbers} and arrive at a contradiction.
+
+\parbf{\ref{ex:set-square-n-gon}.}
+Only $n=4$.
+The question boild to the following:
+for which $n$ there is regular {}\emph{integer} $n$-gon (meaning that each coordinate of each vertex is integer).
+Two cases $n= 3$ and $n= 6$ are impossible by \ref{ex:equilateral triangle}.
+For any remaining $n$, start with a regular integer $n$-gon;
+construct a parallelogram on a each pair of adjacent sides;
+find a smaller regular integer $n$-gon;
+iterate and argue by contradiction.
 
 \parbf{\ref{ex:90-60-30}.}
 Suppose that every initial point has coordinates $(a,b\cdot\sqrt{3})$ for rational values $a$ and $b$.
@@ -2398,10 +2411,14 @@ Observe that three perpendiculars in the picture meet at one point if and only i
 Use this observation a couple of times to verify that the given triangle is equilateral.
 
 \parit{(\ref{ex:verify:bisector}).}
-Suppose that a line $\ell$ passes thru the vertex of the given angle.
-Choose a point $P\in \ell$.
+Suppose that a line $\ell$ passes thru the vertex $B$ of $\angle ABC$.
+
+Assume $\angle ABC$ is not straight.
+Choose a point $P\in \ell\cap [AC]$; it there is no such point then $\ell$ is not a bisector.
 Suppose $X$ and $Y$ are the footpoints of $P$ on the sides of the angle.
 Show and use that $(XY)\perp \ell$ if and only if $\ell$ bisects the angle.
+
+If $\angle ABC$ is straight, then choose any point $P\ne B$ on $\ell$ and check that footpoint of $P$ on $(AB)$ is $B$.
 
 \parbf{\ref{ex:midpoint-proj}.}
 Consider the perspective projection 
@@ -2414,26 +2431,19 @@ Clearly, $M'$ is not the midpoint of~$[A'B']$.
 
 
 \parbf{\ref{ex:comparison}.}
-$(a)$ is strictly stronger than $(b)$,
-$(b)$ is strictly stronger than $(c)$,
-$(a)$ is strictly stronger than $(d)$,
-and $(d)$ is not comparable with $(b)$ and $(c)$.
-Most of these statements follow from \ref{ex:construction-perpendicular},
+We need to compare tools in each of 6 pairs of $(a)$, $(b)$, $(c)$, and $(d)$.
+
+Most of comparisons follow from \ref{ex:construction-perpendicular},
 \ref{prop:perp-perp},
 \ref{ex:consturuction-of-inversion},
 \ref{ex:affine-perp},
-\ref{ex:equilateral triangle}, 
+\ref{ex:equilateral triangle},
 \ref{prob:center-inversor+circumtool}.
 
-To show that $(d)$ is not stronger than $(c)$, show that one cannot construct a midpoint using the set $(d)$ and use the solution of \ref{ex:midpoint-affine}.
-To show that $(b)$ is not stronger than $(d)$, show that given the initial configuration of 6 points 
-$(0,0)$, 
-$(1,0)$,
-$(2,0)$,
-$(0,1)$, 
-$(1,1)$,
-$(2,1)$,
-one can construct an equilateral triangle using the set $(d)$ and apply \ref{ex:equilateral triangle}.
+To compare $(c)$ and $(d)$ try to construct a midpoint, and use  \ref{ex:midpoint-affine}.
+
+To compare $(b)$ and $(d)$,
+start with two unit squares sharing a side and try to construct equilateral triangle; use \ref{ex:equilateral triangle}.
 
 %\subsection*{Chapter~\ref{chap:area}}
 \refstepcounter{chapter}

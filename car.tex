@@ -12,7 +12,7 @@ it is an addictive way to become an expert in the field.
 %\input{brahmagupta.tex}
 %\input{car-kiselyov.tex}
 
-\section{Classical problems}
+\section{Classical problems}\label{sec:Classical-problems}
 
 The solutions to the following two problems are quite nontrivial.
 
@@ -35,7 +35,7 @@ Several solutions to the following problem are presented in \cite{hadamard}.
 
 }
 
-\section{Impossible constructions}
+\section{Impossible constructions}\label{sec:Impossible-constructions}
 
 Impossible construction problems cannot be solved in principle; 
 that is, the required ruler-and-compass construction does not exist.
@@ -48,8 +48,7 @@ The method used in the proofs is indicated in the next section.
 Given a cube, construct a side of a cube with twice the volume.
 \end{thm*}
 
-Given a segment of length $a$,
-construct a segment of length~$\sqrt[3]{2}\cdot a$.
+So, if $a$ is the side of a cube, then one needs to construct a segment of length~$\sqrt[3]{2}\cdot a$.
 
 \begin{thm*}{Squaring the circle}
 Construct a square with the same area as a given disc.
@@ -58,19 +57,11 @@ Construct a square with the same area as a given disc.
 If $r$ is the radius of the given circle, we need to construct a segment of length~$\sqrt{\pi}\cdot r$. 
 
 \begin{thm*}{Angle trisection} 
-Divide a given angle into three equal angles.
+Divide a given angle into three angles of equal measure.
 \end{thm*}
 
 Moreover, ruler-and-compass constructions cannot trisect an angle of size~$\tfrac\pi3$. 
 The existence of such a construction would imply the constructability of a regular 9-gon which is prohibited by the following famous result:
-
-A \index{regular $n$-gon}\emph{regular $n$-gon} inscribed in a circle with center $O$ is a sequence of points $A_1\dots A_n$ on the circle such that 
-\[\measuredangle A_nOA_1=\measuredangle A_1OA_2=\dots=\measuredangle A_{n-1}OA_n=\pm\tfrac2n\cdot \pi.\]
-The points $A_1,\dots, A_n$ are \index{vertex!of a regular $n$-gon}\emph{vertices},
-the segments $[A_1A_2], \z\dots, [A_nA_1]$ are \index{side!of a regular $n$-gon}\emph{sides} 
-and the remaining segments $[A_iA_j]$ are \index{diagonal!of a regular $n$-gon}\emph{diagonals} of the $n$-gon.
-
-The construction of a regular $n$-gon, therefore, is reduced to the construction of an angle with size $\tfrac2n\cdot \pi$.
 
 \begin{thm}{Gauss--Wantzel theorem}\index{Gauss--Wantzel theorem}
 A regular $n$-gon can be constructed with a ruler and a compass 
@@ -78,7 +69,16 @@ if and only if
 $n$ is the product of a power of $2$ and distinct Fermat primes.
 \end{thm}
 
-A \index{Fermat prime}\emph{Fermat prime} is a prime number of the form $2^k+1$ for an integer~$k$.
+Let us explain the terms.
+A \index{regular $n$-gon}\emph{regular $n$-gon} inscribed in a circle with center $O$ is a sequence of points $A_1\dots A_n$ on the circle such that
+\[\measuredangle A_nOA_1=\measuredangle A_1OA_2=\dots=\measuredangle A_{n-1}OA_n=\pm\tfrac2n\cdot \pi.\]
+The points $A_1,\dots, A_n$ are \index{vertex!of a regular $n$-gon}\emph{vertices},
+the segments $[A_1A_2], \z\dots, [A_nA_1]$ are \index{side!of a regular $n$-gon}\emph{sides}
+and the remaining segments $[A_iA_j]$ are \index{diagonal!of a regular $n$-gon}\emph{diagonals} of the $n$-gon.
+
+The construction of a regular $n$-gon, therefore, is reduced to the construction of an angle with size $\tfrac2n\cdot \pi$.
+
+A \index{Fermat prime}\emph{Fermat prime} is a prime number of the form $2^k+1$ for a positive integer~$k$.
 Only five Fermat primes are known  today: $3$, $5$, $17$, $257$, and $65537$.
 For example, 
 \begin{itemize}
@@ -101,7 +101,16 @@ each line is defined by two points on it and each circle is described by its cen
 Similarly, the result of a construction can be described by a finite collection of points.
 
 We may always assume that the initial configuration has at least two points;
-if not, we could add one or two points to the configuration.
+if not, we could add one or two points to the configuration.%
+\footnote{In geometric constructions, we allow choosing \index{free points}\emph{free points}, such as any point on the plane, or a point on a constructed line, or a point that does not lie on a constructed line, or a point on a given line that does not lie on a given circle, and so on.
+
+In principle, when you make such a free choice it is possible to make the right construction by accident.
+Nevertheless, we do not accept such a coincidence as a true construction.
+The result should not depend on chance.
+
+If the initial configuration contains two points, then every construction can be done without choosing free points.
+This is true for the constructions with compass and ruler;
+other sets of tools might require more points.}
 Moreover, by scaling the whole plane, we can assume that the first two points in the initial configuration lie at a unit distance from each other.
 
 In this case, we can choose a  coordinate system, 
@@ -112,7 +121,7 @@ $2\cdot n-4$ numbers --- their coordinates $x_3,y_3,\z\dots,x_n,y_n$.
 \medskip
 
 It turns out that the coordinates of every point constructed with a ruler and compass
-can be written using the numbers $x_3,y_3,\z\dots,x_n,y_n$ and the four arithmetic operations ``$+$'', ``$-$'', ``$\cdot$'', ``$/\,$''
+can be written using the numbers $1,x_3,y_3,\z\dots,x_n,y_n$ and the four arithmetic operations ``$+$'', ``$-$'', ``$\cdot$'', ``$/\,$''
 along with the square root ``$\sqrt{\phantom{a}}\,$''.
 
 For example, assume we want to find the points $X_1=(x_1,y_1)$ and $X_2\z=(x_2,y_2)$ at the intersection of
@@ -129,32 +138,27 @@ $$
 \right.
 $$
 The coordinates $(x_1,y_1)$ and $(x_2,y_2)$ of the points $X_1$ and $X_2$ solve this system.
-Expressing $y$ from the second equation and substituting the result in the first one, gives us a quadratic equation in $x$, 
-which can be solved using ``$+$'', ``$-$'', ``$\cdot$'', ``$/\,$''
-and  ``$\sqrt{\phantom{a}}\,$'' only.
-
-
-The same can be performed for the intersection of two circles. 
-The intersection of two lines is even simpler; 
-it is described as a solution of two linear equations and can be expressed using only four arithmetic operations;
-the square root ``$\sqrt{\phantom{a}}\,$'' is not needed.
+Eliminating one variable and applying the quadratic formula, writes the answer using ``$+$'', ``$-$'', ``$\cdot$'', ``$/\,$'' and  ``$\sqrt{\phantom{a}}\,$''.
+The system for two circcles becomes equivalent after subtracting one equaion from the other.
+For two lines, the system is simpler --- no sneed for ``$\sqrt{\phantom{a}}\,$'' in the answer.
 
 \medskip
 
-On the other hand, it is easy to construct segments of lengths $a+b$ and $a-b$ from two given segments of lengths $a>b$.
+Conversely, we can carry out each of these operations with a ruler and compass.
+It is easy construct segments of lengths $a+b$ and $a-b$ from two given segments of lengths $a>b$.
 
 \begin{wrapfigure}{r}{37mm}
-\vskip-4mm
+\vskip-0mm
 \centering
 \includegraphics{mppics/pic-286}
 \end{wrapfigure}
 
 To perform ``$\cdot$'', ``$/\,$''
 and ``$\sqrt{\phantom{a}}\,$'' consider the following picture:
-let $[AB]$ be a diameter of a circle; 
-fix a point $C$ on the circle and let $D$ be the footpoint of $C$ on~$[AB]$.
+$A$ and $B$ are ends of a diameter of a circle,
+$C$ is another point on the circle and $D$ is the footpoint of $C$ on~$[AB]$.
 By Corollary~\ref{cor:right-angle-diameter}, the angle $ACB$ is right.
-Therefore 
+Therefore,
 $$\triangle ABC\sim\triangle ACD\sim \triangle CBD.$$
 It follows that $AD\cdot BD=CD^2$. 
 
@@ -195,15 +199,15 @@ That is, $\sqrt[3]{2}$ cannot be expressed thru integers using
 \item The impossibility of squaring the circle states that 
 $\sqrt{\pi}$, or equivalently $\pi$, is not a constructible number.
 
-\item The impossibility of angle trisection states that $\cos\tfrac\alpha3$ is not a constructible number from $\cos\alpha$.
+\item The impossibility of angle trisection states that $\cos\tfrac\alpha3$ need not be constructible from $\cos\alpha$.
 
 \item The \index{Gauss--Wantzel theorem}\emph{Gauss--Wantzel theorem} says for which integers $n$ the number 
 $\cos\tfrac{2\cdot\pi}n$ is constructible.
 \end{itemize} 
-Some of these statements might look evident, 
-but rigorous proofs require some knowledge of abstract algebra (namely, the \textit{field theory})
-which is out of the scope of this book. 
-In the next section, we discuss similar but simpler examples of impossible constructions with an unusual tool.
+The statndard proofs are done by means of abstract algebra (namely, the \textit{field theory}),
+but the first and third statements admit elementary proofs; see \cite[III, §3]{courant-robbins}.
+In the next section, we discuss examples of impossible constructions with an unusual tool;
+it removes the square-root key from our calculator and makes the problem simpler.
 
 }
 
@@ -215,7 +219,7 @@ In the next section, we discuss similar but simpler examples of impossible const
 \end{enumerate}
 \end{thm}
 
-\section{Set-square constructions}
+\section{Set-square constructions}\label{sec:set-square}
 
 A \index{set-square}\emph{set-square} (or 45°-{}\emph{set-square}) is a construction tool shown in the picture ---
 it can produce a line thru a given point
@@ -238,7 +242,7 @@ along with the arithmetic operations ``$+$'', ``$-$'', ``$\cdot$'', and ``$/$''.
 \end{thm}
 
 
-\begin{wrapfigure}{о}{26mm}
+\begin{wrapfigure}{o}{26mm}
 \vskip-2mm
 \centering
 \includegraphics{mppics/pic-288}
@@ -250,27 +254,31 @@ The ``only-if'' part is proved by induction on the number of elementary construc
 
 Unlike Theorem~\ref{thm:constructible-numbers} it can be applied directly to show the impossibility of some constructions with a set-square --- no need to delve into the field theory.
 
-If all the coordinates $x_3,y_3,\dots,x_n,y_n$ are rational numbers, then the theorem above implies that with a set-square, one can only construct points with rational coordinates.
-A point with both rational coordinates is called \index{rational point}\emph{rational},
-and if at least one of the coordinates is irrational, then the point is called \index{irrational point}\emph{irrational}.
+Assume that all points in the initial configuration are \index{rational point}\emph{rational}; that is, both coordinates of each point is rational.
+Then the theorem implies that with a set-square, one can construct only rational points.
 
 \begin{thm}{Exercise}\label{ex:equilateral triangle}
 Show that it is impossible to construct an equilateral triangle with a given base using
-the set-square.
+a set-square.
+\end{thm}
+
+\begin{thm}{Exercise}\label{ex:set-square-bisect}
+Show that it is impossible to bisect a given angle with a set-square only.
+\end{thm}
+
+\begin{thm}{Advanced exercise}\label{ex:set-square-n-gon}
+For which integers $n\ge 3$ can one construct a regular
+$n$-gon  with a set-square only.?
 \end{thm}
 
 {
 
 \begin{wrapfigure}{r}{26mm}
-\vskip-8mm
+\vskip-0mm
 \centering
 \includegraphics{mppics/pic-289}
 \end{wrapfigure}
 
-
-\begin{thm}{Exercise}\label{ex:set-square-bisect}
-Show that it is impossible to bisect a given angle with the set-square only.
-\end{thm}
 
 \begin{thm}{Advanced exercise}\label{ex:90-60-30}
 Consider another tool --- a 30°-set-square that can produce a line thru a given point
@@ -278,7 +286,7 @@ that makes the angles
 $\tfrac\pi2$, $\pm\tfrac\pi3$, $\pm\tfrac\pi6$
 with a given line and can be used as a ruler.
 
-{Show that it is impossible to construct a square with the 30°-set-square.}
+Show that it is impossible to construct a square with the 30°-set-square.
 \end{thm}
 
 }
@@ -288,10 +296,14 @@ with a given line and can be used as a ruler.
 
 Suppose we need to verify that a given configuration is defined by a certain property. 
 Is it possible to do this task by geometric construction with the given tools?
-We assume that we can \textit{verify} that two constructed points coincide.
+We assume that we can \textit{verify only} that two constructed points coincide.
+This should give an intuitive idea of verification; a formal definition is involved.
 
-Evidently, if a configuration is constructible, then it is \index{verifiable construction}\emph{verifiable}%
-\footnote{Adopting the terminology of computability theory, we may also say that such a construction is \index{decidable construction}\emph{decidable}.} --- simply repeat the construction and check if the result is the same.
+If a configuration is constructible, then it is \index{verifiable construction}verifiable
+%\footnote{Adopting the terminology of computability theory, we may also say that such a construction is \index{decidable construction}\emph{decidable}.}
+--- simply repeat the construction and check if the result is the same.
+However, verifications are typically than construction --- consider the problems from \ref{sec:Classical-problems}.
+
 Some nonconstructible configurations are verifiable.
 For example, it does not pose a problem to verify that the given angle is trisected while it is impossible to trisect a given angle with a ruler and compass.
 A regular 7-gon provides another example of that type --- it is easy to verify, while the Gauss--Wantzel theorem states that it is impossible to construct with a ruler and compass.
@@ -320,14 +332,6 @@ Show that with a circumtool and an inversor,
 it is impossible to verify that a given point is the center of a given circle~$\Gamma$.
 In particular, it is impossible to construct the center with a circumtool only.
 \end{thm}
-
-\parbf{Remark.}
-In geometric constructions, we allow choosing \index{free points}\emph{free points}, such as any point on the plane, or a point on a constructed line, or a point that does not lie on a constructed line, or a point on a given line that does not lie on a given circle, and so on.
-
-In principle, when you make such a free choice it is possible to make the right construction by accident.
-Nevertheless, we do not accept such a coincidence as a true construction.
-The result should not depend on chance.
-
 
 \parit{Solution.}\label{page:solution-for-ex:circumtool}
 Arguing by contradiction, 
@@ -359,6 +363,8 @@ In particular, it is impossible to construct the midpoint only with a ruler.
 \end{thm}
 
 The following theorem is a stronger version of the exercise above.
+Compare it with Exercises~\ref{ex:center-circ-affine}
+and~\ref{ex:concentric-circ}.
 
 \begin{thm}{Theorem}\label{thm:circle-center-proj}
 There is no ruler-only construction verifying that a given point is the center of a given circle.
@@ -382,7 +388,7 @@ is a circle and the plane $\Pi'$ containing $\Gamma'$ is not parallel to $\Pi$;
 any sphere $\Sigma$ in a general position will do.
 
 Let $Z$ and $Z'$ denote the centers of $\Gamma$ and~$\Gamma'$.
-Note that  $Z'\z\notin(OZ)$.
+Note that  $Z'\z\notin(OZ)$. %\ref{ex:parallelogram-proj}
 It follows that the perspective projection $\Pi\to \Pi'$ with center $O$ sends $\Gamma$ to $\Gamma'$, but $Z'$ is not the image of~$Z$.
 \qeds
 
@@ -391,10 +397,7 @@ It follows that the perspective projection $\Pi\to \Pi'$ with center $O$ sends $
 We say that one set of tools is {}\emph{stronger} than another if any configuration of points that can be constructed with the second set can also be constructed with the first set.
 If in addition, there is a configuration constructible with the first set, but not constructible with the second, then we say that the first set is {}\emph{strictly stronger} than the second.
 Otherwise (that is, if any configuration that can be constructed with the first set can be constructed with the second), we say that the sets of tools are {}\emph{equivalent}. 
-Two sets of tools might also be {}\emph{incomparable};
-that is, there are constructions possible with the first set of tools and impossible with the second, and the other way around.
-
-As an example, consider the following classical result:
+The following theorem provides a very classical example
 
 \begin{thm}{Mohr--Mascheroni theorem}\index{Mohr--Mascheroni theorem}
 Compass alone is equivalent to ruler and compass.
@@ -412,10 +415,13 @@ Therefore the Mohr--Mascheroni theorem will follow once we solve the following t
 \end{enumerate}
 Indeed, once we have these two constructions, we can do every step of a ruler-and-compass construction using a compass alone.
 
-If you wonder how such a theorem can be proved, read about the \textit{Peaucellier--Lipkin inversor};
-it is a planar linkage capable of transforming rotary motion into perfect straight-line motion.
+The proof uses the \textit{Peaucellier--Lipkin inversor}, which leads to a construction of invertion of a point with a compass alone.
 Another classical theorem that can be proved using this linkage is the so-called \index{Poncelet--Steiner theorem}\emph{Poncelet--Steiner theorem};
 it states that \textit{the set of ruler and compass is equivalent to the ruler alone, provided that a single circle and its center are given}.
+
+Two sets of tools might also be {}\emph{incomparable};
+that is, there are constructions possible with the first set of tools and impossible with the second, and the other way around.
+For example 45°-set-square and 30°-set-square discussed in \ref{sec:set-square} are incompatible: a square is constructible with 45°-set-square and an equilateral triangel with 30°-set-square, but \ref{ex:equilateral triangle} and \ref{ex:90-60-30} imply that each construction is impossible with the other tool.
 
 \begin{thm}{Exercise}\label{ex:comparison}
 Compare the following sets of tools:
