@@ -209,18 +209,22 @@ $\sqrt{\pi}$, or equivalently $\pi$, is not a constructible number.
 
 \item The \index{Gauss--Wantzel theorem}\emph{Gauss--Wantzel theorem} says for which integers $n$ the number 
 $\cos\tfrac{2\cdot\pi}n$ is constructible.
-\end{itemize} 
-The formal proofs require \textit{field theory}, but the following sketch gives an idea for the first statement; see also \cite[III, §3]{courant-robbins}.
+\end{itemize}
+The standard proofs use \textit{field theory}.
+The following sketch gives an idea for the first statement; see also \cite[III, §3]{courant-robbins}.
 
-\parit{Sketch of impossibility of the doubling-cube.}
-Arguing by contradictio we can find numbers $a$, $b$ and $c$ such that $\sqrt[3]{2}=a+b\cdot \sqrt{c}$, but $\sqrt[3]{2}$ cannot be expressed expressed thru $a$, $b$ and $c$ using only
-``$+$'', ``$-$'', ``$\cdot$'', and ``$/\,$'' (without ``$\sqrt{\phantom{a}}\,$'').
-Since $2=(a+b\cdot \sqrt{c})^3$, we get
-\[\sqrt{c}=\frac{2-a^3-3\cdot a\cdot b^2\cdot c}{3\cdot a^2\cdot b+b^3\cdot c}
-\quad\text{and hence}\quad
-\sqrt[3]{2}=a+b\cdot \frac{2-a^3-3\cdot a\cdot b^2\cdot c}{3\cdot a^2\cdot b+b^3\cdot c},
-\]
-which bring us at a contradiction.
+\parit{Why doubling the cube is impossible.}
+Start with all rational numbers.
+At each step, take one new square root and include all numbers obtainable by the four arithmetic operations.
+
+Suppose the irrational number $\sqrt[3]{2}$ first appears when we take $\sqrt c$.
+Straightborward algebraic manupulation show that
+$\sqrt[3]{2}=a+b\cdot\sqrt c$,
+where $a$ and $b$ were already available.
+Cubing, we get
+\[b\cdot(3\cdot a^2+b^2\cdot c)\cdot\sqrt c
+=2-a^3-3\cdot a\cdot b^2\cdot c.\]
+Since $b\ne0$ and $c>0$, it follows that $\sqrt c$ was already available --- a contradiction.
 \qeds
 
 In the next section, we discuss examples of impossible constructions with an unusual tool;
@@ -379,11 +383,14 @@ Show that there is no ruler-only construction verifying that a given point is a 
 In particular, it is impossible to construct the midpoint only with a ruler.
 \end{thm}
 
-The same idea can prove the following stronger statemnt of the exercise above, but it uses in addition Exercise~\ref{ex:cone}.
+The same idea proves the following stronger statement.
+It uses in addition Exercise~\ref{ex:cone} for a slightly oblique circular cone;
+the perspective projection is centered at the tip, and it maps the plane of the base to the plane of the other circular section.
+Applying Exercise~\ref{ex:parallelogram-proj} to a rectangle inscribed in the base,
+one can show that the center of base does not go to the center of section.
 Another proof can be built on the projective model of the hyperbolic plane:
-use the given circle as the absolute and apply an h-motion, moving its Euclidean center.
-Compare it with Exercises~\ref{ex:center-circ-affine}.
-and~\ref{ex:concentric-circ}.
+choose an h-motion close to the identity that moves its Euclidean center.
+
 
 \begin{thm}{Theorem}\label{thm:circle-center-proj}
 There is no ruler-only construction verifying that a given point is the center of a given circle.
