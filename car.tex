@@ -148,26 +148,31 @@ For two lines, the system is simpler, and no square root is needed.
 Conversely, we can carry out each of these operations with a ruler and compass.
 It is easy to construct segments of lengths $a+b$ and $a-b$ from two given segments of lengths $a>b$.
 
-\begin{wrapfigure}{r}{37mm}
-\vskip-0mm
-\centering
-\includegraphics{mppics/pic-286}
-\end{wrapfigure}
-
 To perform ``$\cdot$'', ``$/\,$''
 and ``$\sqrt{\phantom{a}}\,$'' consider the following picture:
 $A$ and $B$ are ends of a diameter of a circle,
 $C$ is another point on the circle and $D$ is the footpoint of $C$ on~$[AB]$.
 By Corollary~\ref{cor:right-angle-diameter}, the angle $ACB$ is right.
+
+{
+
+\begin{wrapfigure}{o}{37mm}
+\vskip-0mm
+\centering
+\includegraphics{mppics/pic-286}
+\end{wrapfigure}
+
 Therefore,
-$$\triangle ABC\sim\triangle ACD\sim \triangle CBD.$$
-It follows that $AD\cdot BD=CD^2$. 
+$$\triangle ABC\sim\triangle ACD\sim \triangle CBD,$$
+and it follows that $AD\cdot BD=CD^2$.
 
 Using this picture, one should guess a solution to the following exercise.
 
 \begin{thm}{Exercise}\label{ex:a2/b}
-Given two line segments with lengths $a$ and $b$, provide a ruler-and-compass construction of segments with lengths $\tfrac {a^2}b$ and $\sqrt{a\cdot b}$.
+Given two line segments with lengths $a$ and $b$, provide a ruler-and-compass construction of segments with lengths $\tfrac {a^2}b$ and~$\sqrt{a\cdot b}$.
 \end{thm}
+
+}
 
 
 Taking $1$ for $a$ or $b$ above, we can produce 
@@ -205,8 +210,19 @@ $\sqrt{\pi}$, or equivalently $\pi$, is not a constructible number.
 \item The \index{Gauss--Wantzel theorem}\emph{Gauss--Wantzel theorem} says for which integers $n$ the number 
 $\cos\tfrac{2\cdot\pi}n$ is constructible.
 \end{itemize} 
-The standard proofs use \textit{field theory},
-but the first and third statements admit elementary proofs; see \cite[III, §3]{courant-robbins}.
+The formal proofs require \textit{field theory}, but the following sketch gives an idea for the first statement; see also \cite[III, §3]{courant-robbins}.
+
+\parit{Sketch of impossibility of the doubling-cube.}
+Arguing by contradictio we can find numbers $a$, $b$ and $c$ such that $\sqrt[3]{2}=a+b\cdot \sqrt{c}$, but $\sqrt[3]{2}$ cannot be expressed expressed thru $a$, $b$ and $c$ using only
+``$+$'', ``$-$'', ``$\cdot$'', and ``$/\,$'' (without ``$\sqrt{\phantom{a}}\,$'').
+Since $2=(a+b\cdot \sqrt{c})^3$, we get
+\[\sqrt{c}=\frac{2-a^3-3\cdot a\cdot b^2\cdot c}{3\cdot a^2\cdot b+b^3\cdot c}
+\quad\text{and hence}\quad
+\sqrt[3]{2}=a+b\cdot \frac{2-a^3-3\cdot a\cdot b^2\cdot c}{3\cdot a^2\cdot b+b^3\cdot c},
+\]
+which bring us at a contradiction.
+\qeds
+
 In the next section, we discuss examples of impossible constructions with an unusual tool;
 it removes the square-root key from our calculator and makes the problem simpler.
 
@@ -296,7 +312,7 @@ Show that it is impossible to construct a square with the 30°-set-square.
 \label{sec:verification}
 
 Suppose we can check whether two marked points coincide, and
-we can also tell the order of marked points on a curve that we can draw with our tools (the order is cyclic unless it is a line drawn with a ruler).
+we can also tell the order of marked points on a curve that we can draw with our tools (we use linear order on lines drawn with a ruler and cyclic order otherwise).
 These are the only tests we allow.
 Can we check whether a proposed solution is correct?
 
@@ -339,7 +355,7 @@ Arguing by contradiction,
 assume we have a verifying construction. 
 
 Apply an inversion across a circle perpendicular to $\Gamma$ to the whole construction.
-According to Corollary~\ref{cor:perp-inverse-clines},
+By Corollary~\ref{cor:perp-inverse-clines},
 the circle
 $\Gamma$ maps to itself.
 Recall that the inversion sends a circline to a circline (\ref{thm:inverse-cline}) and respects inversion (\ref{cor:invese-comp}).
@@ -354,44 +370,27 @@ However, this construction claims that this new point is the center as well --- 
 A similar example of impossible constructions for a ruler and a parallel tool
  is given in Exercise~\ref{ex:affine-perp}.
  
-Let us discuss another example of a ruler-only construction.
-Note that ruler-only constructions are invariant with respect to the projective transformations. 
-In particular, to solve the following exercise, it is sufficient to construct a projective transformation that fixes two points and moves slightly their midpoint.
+Let us discuss another example.
+Note that ruler-only constructions are invariant with respect to projective transformations that move the constructed points only slightly (so their order on the lines is preserved).
+In particular, to solve the following exercise, it is sufficient to construct such a transformation that fixes two points and moves their midpoint.
 
 \begin{thm}{Exercise}\label{ex:midpoint-proj}
 Show that there is no ruler-only construction verifying that a given point is a  midpoint of a given segment.
 In particular, it is impossible to construct the midpoint only with a ruler.
 \end{thm}
 
-The following theorem is a stronger version of the exercise above.
-Compare it with Exercises~\ref{ex:center-circ-affine}
+The same idea can prove the following stronger statemnt of the exercise above, but it uses in addition Exercise~\ref{ex:cone}.
+Another proof can be built on the projective model of the hyperbolic plane:
+use the given circle as the absolute and apply an h-motion, moving its Euclidean center.
+Compare it with Exercises~\ref{ex:center-circ-affine}.
 and~\ref{ex:concentric-circ}.
 
 \begin{thm}{Theorem}\label{thm:circle-center-proj}
 There is no ruler-only construction verifying that a given point is the center of a given circle.
 In particular, it is impossible to construct the center only with a ruler.
+
 \end{thm}
 
-The proof uses the construction in Exercise~\ref{ex:cone}.
-Another proof can be built on the projective model of the hyperbolic plane:
-take the given circle as the absolute and choose an h-motion that moves its Euclidean center.
-
-\parit{Sketch of the proof.}
-The same argument as in the problem above shows that 
-it is sufficient to construct a projective transformation 
-that sends the given circle $\Gamma$ to a circle $\Gamma'$ such that the center of $\Gamma'$ is very close to the image of the center of~$\Gamma$, but different.
-
-Choose a circle $\Gamma$ that lies in the plane $\Pi$ in the Euclidean space.
-By Theorem~\ref{thm:inversion-3d}, 
-the inverse of a circle across a sphere is a circle or a line.
-Fix a sphere $\Sigma$ with the center $O$ so that the inversion $\Gamma'$ of $\Gamma$
-is a circle and the plane $\Pi'$ containing $\Gamma'$ is not parallel to $\Pi$;
-you may start with a large sphere containg $\Gamma$ and move it a bit aside.
-
-Let $Z$ and $Z'$ denote the centers of $\Gamma$ and~$\Gamma'$.
-Note that  $Z'\z\notin(OZ)$. %\ref{ex:parallelogram-proj}
-It follows that the perspective projection $\Pi\to \Pi'$ with center $O$ sends $\Gamma$ to $\Gamma'$, but $Z'$ is not the image of~$Z$.
-\qeds
 
 \section{Comparison of construction tools}
 
