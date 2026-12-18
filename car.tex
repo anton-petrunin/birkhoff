@@ -45,7 +45,7 @@ The method used in the proofs is indicated in the next section.
 
 
 \begin{thm*}{Doubling the cube}
-Given a cube, construct a side of a cube with twice the volume.
+Given a cube, construct an edge of a cube with twice the volume.
 \end{thm*}
 
 So, if $a$ is the edge length of a cube, then one needs to construct a segment of length~$\sqrt[3]{2}\cdot a$.
@@ -140,7 +140,7 @@ $$
 The coordinates $(x_1,y_1)$ and $(x_2,y_2)$ of the points $X_1$ and $X_2$ solve this system.
 Eliminating one variable and applying the quadratic formula, we obtain the answer using only
 ``$+$'', ``$-$'', ``$\cdot$'', ``$/\,$'', and ``$\sqrt{\phantom{a}}\,$''.
-For two circles, the system of equations is equivalent.
+For two circles, the system reduces to one of the same form.
 For two lines, the system is simpler, and no square root is needed.
 
 \medskip
@@ -255,7 +255,7 @@ The ``only-if'' part is proved by induction on the number of elementary construc
 
 Unlike Theorem~\ref{thm:constructible-numbers} it can be applied directly to show the impossibility of some constructions with a set-square --- no need to dive into field theory.
 
-Assume that all points in the initial configuration are \index{rational point}\emph{rational}; that is, both coordinates of each point is rational.
+Assume that all points in the initial configuration are \index{rational point}\emph{rational}; that is, both coordinates of each point are rational.
 Then the theorem implies that with a set-square, one can construct only rational points.
 
 \begin{thm}{Exercise}\label{ex:equilateral triangle}
@@ -296,10 +296,9 @@ Show that it is impossible to construct a square with the 30°-set-square.
 \label{sec:verification}
 
 Suppose we can check whether two marked points coincide, and
-we can also tell the order of marked points on a curve that we can draw with our tools;
-for circles and circlines, the order is cyclic.
+we can also tell the order of marked points on a curve that we can draw with our tools (the order is cyclic unless it is a line drawn with a ruler).
 These are the only tests we allow.
-Can we verify an already finished configuration?
+Can we check whether a proposed solution is correct?
 
 If a configuration is constructible, then it is \index{verifiable construction}verifiable
 %\footnote{Adopting the terminology of computability theory, we may also say that such a construction is \index{decidable construction}\emph{decidable}.}
@@ -357,7 +356,7 @@ A similar example of impossible constructions for a ruler and a parallel tool
  
 Let us discuss another example of a ruler-only construction.
 Note that ruler-only constructions are invariant with respect to the projective transformations. 
-In particular, to solve the following exercise, it is sufficient to construct a projective transformation that fixes two points and moves their midpoint.
+In particular, to solve the following exercise, it is sufficient to construct a projective transformation that fixes two points and moves slightly their midpoint.
 
 \begin{thm}{Exercise}\label{ex:midpoint-proj}
 Show that there is no ruler-only construction verifying that a given point is a  midpoint of a given segment.
@@ -380,14 +379,14 @@ take the given circle as the absolute and choose an h-motion that moves its Eucl
 \parit{Sketch of the proof.}
 The same argument as in the problem above shows that 
 it is sufficient to construct a projective transformation 
-that sends the given circle $\Gamma$ to a circle $\Gamma'$ such that the center of $\Gamma'$ is not the image of the center of~$\Gamma$.
+that sends the given circle $\Gamma$ to a circle $\Gamma'$ such that the center of $\Gamma'$ is very close to the image of the center of~$\Gamma$, but different.
 
 Choose a circle $\Gamma$ that lies in the plane $\Pi$ in the Euclidean space.
 By Theorem~\ref{thm:inversion-3d}, 
 the inverse of a circle across a sphere is a circle or a line.
 Fix a sphere $\Sigma$ with the center $O$ so that the inversion $\Gamma'$ of $\Gamma$
 is a circle and the plane $\Pi'$ containing $\Gamma'$ is not parallel to $\Pi$;
-any sphere $\Sigma$ in a general position will do.
+you may start with a large sphere containg $\Gamma$ and move it a bit aside.
 
 Let $Z$ and $Z'$ denote the centers of $\Gamma$ and~$\Gamma'$.
 Note that  $Z'\z\notin(OZ)$. %\ref{ex:parallelogram-proj}
@@ -399,7 +398,7 @@ It follows that the perspective projection $\Pi\to \Pi'$ with center $O$ sends $
 We say that one set of tools is {}\emph{stronger} than another if any configuration of points that can be constructed with the second set can also be constructed with the first set.
 If in addition, there is a configuration constructible with the first set, but not constructible with the second, then we say that the first set is {}\emph{strictly stronger} than the second.
 Otherwise (that is, if any configuration that can be constructed with the first set can be constructed with the second), we say that the sets of tools are {}\emph{equivalent}. 
-The following theorem provides a classical example
+The following theorem provides a classical example.
 
 \begin{thm}{Mohr--Mascheroni theorem}\index{Mohr--Mascheroni theorem}
 Compass alone is equivalent to ruler and compass.
@@ -417,7 +416,8 @@ Therefore the Mohr--Mascheroni theorem will follow once we solve the following t
 \end{enumerate}
 Indeed, once we have these two constructions, we can do every step of a ruler-and-compass construction using a compass alone.
 
-One proof uses the \textit{Peaucellier--Lipkin inversor}, which leads to a construction of invertion of a point with a compass alone.
+One proof uses the \textit{Peaucellier--Lipkin inversor}, which leads to
+a construction of the inverse of a point with a compass alone.
 The same idea can be used to prove the \index{Poncelet--Steiner theorem}\emph{Poncelet--Steiner theorem};
 it states that \textit{the set of ruler and compass is equivalent to the ruler alone, provided that a single circle and its center are given}.
 
