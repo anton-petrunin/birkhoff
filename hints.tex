@@ -2382,18 +2382,21 @@ Therefore, $n$ is divisible by 3 --- a contradiction.}
 \parbf{\ref{ex:set-square-bisect}.}
 Assume that one can construct a bisector of $\angle AOB$, where $A=(1,0)$, $O=(0,0)$, and $B=(1,1)$.
 Let $D$ be the point of intersection of the bisector with the line $(AB)$.
-Use \ref{lem:bisect-ratio} to show that $D$ is irrational.
+Use \ref{lem:bisect-ratio} to show that $D$ is not a rational point.
 Apply \ref{thm:set-square-constructible-numbers} and arrive at a contradiction.
 
 \parbf{\ref{ex:set-square-n-gon}.}
 Only $n=4$.
 The question boild to the following:
-for which $n$ there is regular {}\emph{integer} $n$-gon (meaning that each coordinate of each vertex is integer).
-Two cases $n= 3$ and $n= 6$ are impossible by \ref{ex:equilateral triangle}.
-For any remaining $n$, start with a regular integer $n$-gon;
-construct a parallelogram on a each pair of adjacent sides;
-find a smaller regular integer $n$-gon;
-iterate and argue by contradiction.
+\textit{for which $n$ there is regular {}\emph{integer} $n$-gon} (meaning that each coordinate of each vertex is integer).
+
+Rule out $n=3$ and $n=6$ using \ref{ex:equilateral triangle}.
+
+For $n=5$ or $n\ge7$, complete each pair of adjacent sides
+to a parallelogram.
+Show that the new vertices form a smaller integer regular
+$n$-gon.
+Repeat and think.
 
 \parbf{\ref{ex:90-60-30}.}
 Suppose that every initial point has coordinates $(a,b\cdot\sqrt{3})$ for rational values $a$ and $b$.
@@ -2431,9 +2434,9 @@ Clearly, $M'$ is not the midpoint of~$[A'B']$.
 
 
 \parbf{\ref{ex:comparison}.}
-We need to compare tools in each of 6 pairs of $(a)$, $(b)$, $(c)$, and $(d)$.
+There are six pairs to compare of $(a)$, $(b)$, $(c)$, and $(d)$.
 
-Most of comparisons follow from \ref{ex:construction-perpendicular},
+Most of the comparisons follow from \ref{ex:construction-perpendicular},
 \ref{prop:perp-perp},
 \ref{ex:consturuction-of-inversion},
 \ref{ex:affine-perp},
@@ -2443,7 +2446,7 @@ Most of comparisons follow from \ref{ex:construction-perpendicular},
 To compare $(c)$ and $(d)$ try to construct a midpoint, and use  \ref{ex:midpoint-affine}.
 
 To compare $(b)$ and $(d)$,
-start with two unit squares sharing a side and try to construct equilateral triangle; use \ref{ex:equilateral triangle}.
+start with two unit squares sharing a side and try to construct an equilateral triangle on their common side; use \ref{ex:equilateral triangle}.
 
 %\subsection*{Chapter~\ref{chap:area}}
 \refstepcounter{chapter}
