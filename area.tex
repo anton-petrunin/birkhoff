@@ -34,6 +34,7 @@ We say that a point $X$ lies \index{inside!a triangle}\emph{inside} a nondegener
 The set of all points inside $\triangle ABC$ 
 and on its sides $[AB]$, $[BC]$, $[CA]$
 will be called \index{triangle!solid triangle}\index{solid!triangle}\emph{solid triangle} $ABC$ and denoted by \index{25@$\solidtriangle$}$\solidtriangle ABC$.
+Note that $\solidtriangle ABC$ is defined only if $\triangle ABC$ is nondegenerate.
 
 \begin{thm}{Exercise}\label{ex:triangle-convex}
 Show that every solid triangle is \index{convex set}\emph{convex};
@@ -55,7 +56,7 @@ Recall that $\triangle ABC$ is an ordered triple of distinct points
 (see Section~\ref{sec:cong-triangles}),
 while $\solidtriangle ABC$ is an infinite set of points.
 
-In particular, $\solidtriangle ABC=\solidtriangle BAC$ for every triangle $ABC$.
+In particular, $\solidtriangle ABC=\solidtriangle BAC$ for every nondegenerate triangle $ABC$.
 Indeed, any point that belongs to the set $\solidtriangle ABC$ 
 also belongs to the set $\solidtriangle BAC$
 and the other way around.
@@ -148,9 +149,6 @@ as well as the intersection $\mathcal{P}\cap\mathcal{Q}$,
 are also polygonal sets.
 \end{thm}
 
-A class of sets that is closed with respect to union and intersection is called a {}\emph{ring of sets}.
-The claim above, therefore, states that polygonal sets in the plane form a ring of sets.
-
 \parit{Informal proof.}
 Let us present $\mathcal{P}$ and $\mathcal{Q}$
 as a union of a finite collection of elementary sets $\mathcal{P}_1,\dots,\mathcal{P}_k$ 
@@ -193,7 +191,7 @@ that returns a nonnegative real number $\area\mathcal{P}$ for every polygonal se
 \textit{
 \begin{enumerate}[(a)]
 \item
-$\area\mathcal{K}_1=1$
+$\area\emptyset=0$ and $\area\mathcal{K}_1=1$
 where  $\mathcal{K}_1$ is a solid unit square;
 \item\label{area-3} the conditions
 \begin{align*}
@@ -220,21 +218,15 @@ for any two polygonal sets $\mathcal{P}$ and $\mathcal{Q}$.
 The first condition is called {}\emph{normalization}; essentially, it states that a solid unit square is used as the unit of area.
 The three conditions in \textit{(\ref{area-3})} are called {}\emph{invariance}, {}\emph{monotonicity}, and {}\emph{additivity}.
 
-The Lebesgue measure is an example of an area function.
-Namely, if one takes the area of $\mathcal{P}$ to be its Lebesgue measure,
-then the function $\mathcal{P} \mapsto \area\mathcal{P}$ satisfies the above conditions.
-
-The construction of the Lebesgue measure can be found in any textbook on real analysis.
-We do not discuss it here.
-
-If the reader is not familiar with the Lebesgue measure, the existence of an area function can be taken for granted;
-it might be added to the axioms, altho it follows from axioms \ref{def:birkhoff-axioms:0}--\ref{def:birkhoff-axioms:4}.
-In any case, we will use the following statement without proof.
+We will take the existence of such a function for granted;
+that is,
+we will use the following statement without proof.
 
 \begin{thm}{Claim}
 An area function exists.
 \end{thm}
 
+The uniqueness of area function will be addressed in Exercise~\ref{ex:subdivision}.
 
 \section{Vanishing area and subdivisions}
 
@@ -327,34 +319,18 @@ Then
 Assume \(n = 2\).
 Since \(\mathcal{Q}_1 \cap \mathcal{Q}_2\) is degenerate, Corollary~\ref{cor:degenerate} implies that \(\area(\mathcal{Q}_1 \cap \mathcal{Q}_2) = 0\).
 By the additivity of area,
-\begin{align*}
+\[
+\begin{aligned}
 \area \mathcal{P} &= \area \mathcal{Q}_1 + \area \mathcal{Q}_2 - \area (\mathcal{Q}_1 \cap \mathcal{Q}_2) \\
 &= \area \mathcal{Q}_1 + \area \mathcal{Q}_2.
-\end{align*}
+\end{aligned}
+\eqlbl{eq:areaP=areaQ+areaQ}
+\]
 
-By repeatedly applying this formula, we obtain the general case.
-Indeed, suppose \(\mathcal{P}\) is subdivided into \(\mathcal{Q}_1, \dots, \mathcal{Q}_n\).
-Observe that
-\[
-\mathcal{Q}_i \cap (\mathcal{Q}_{i+1} \cup \dots \cup \mathcal{Q}_n)
-= (\mathcal{Q}_i \cap \mathcal{Q}_{i+1}) \cup \dots \cup (\mathcal{Q}_i \cap \mathcal{Q}_n)
-\]
-for each \(i\).
-Since every intersection \(\mathcal{Q}_i \cap \mathcal{Q}_j\) is degenerate,
-the intersection $\mathcal{Q}_i \cap (\mathcal{Q}_{i+1} \cup \dots \cup \mathcal{Q}_n)$
-is also degenerate.
-Consequently,
-\[
-\area(\mathcal{Q}_i \cap (\mathcal{Q}_{i+1} \cup \dots \cup \mathcal{Q}_n)) = 0
-\]
-for each \(i\).
-Therefore,
-\begin{align*}
-\area \mathcal{P} &= \area \mathcal{Q}_1 + \area (\mathcal{Q}_2 \cup \dots \cup \mathcal{Q}_n) \\
-&= \area \mathcal{Q}_1 + \area \mathcal{Q}_2 + \area (\mathcal{Q}_3 \cup \dots \cup \mathcal{Q}_n) \\
-&\ \ \ \vdots \\
-&= \area \mathcal{Q}_1 + \area \mathcal{Q}_2 + \dots + \area \mathcal{Q}_n.
-\end{align*}
+The general is be proved by induction on $n$.
+Namely, by \ref{eq:areaP=areaQ+areaQ} the last two pieces $\mathcal{Q}_{n-1}$ and $\mathcal{Q}_n$ can be merged in $\mathcal{Q}_{n-1}\cup\mathcal{Q}_n$.
+The union intersects each of the remaining pieces $Q_1,\dots,Q_{n-2}$ in a union of two degenerate sets, which is again degenerate.
+Therefore, we still have a subdivision, and we can repeat the same step.
 \qedsf
 
 \parbf{Remark.}
@@ -398,9 +374,8 @@ Suppose $a\le a'$ and $b\le b'$.
 Then we can assume that $\mathcal{R}_{a,b}\subset \mathcal{R}_{a',b'}$, and by the monotonicity of area, we have
 \[s(a,b)\le s(a',b').\eqlbl{s(a,b)>s(a',b')}\]
 
-Now let us argue by contradiction.
-Assume that $s(a,b)\ne a\cdot b$ for some $a>0$ and $b>0$.
-Then $s(a,b)> a\cdot b$ or $s(a,b) <a\cdot b$.
+If $s(a,b)\ne a\cdot b$ for some $a>0$ and $b>0$, we will trap our rectangle between two rectangles with rational side lengths an arrive at a contradiction.
+We need to consider two cases: $s(a,b)> a\cdot b$ and $s(a,b) <a\cdot b$.
 
 \raggedcolumns\setlength{\multicolsep}{.5mm}
 \setlength{\columnseprule}{1pt}
@@ -414,15 +389,6 @@ a< \tfrac kn&\le a+\tfrac1n,
 \\
 b<\tfrac mn&\le b+\tfrac1n.
 \end{align*}
-By \ref{s(a,b)>s(a',b')} and \ref{eq:a(a,b)=ab-}, we get that
-\begin{align*}
-s(a,b)&\le s(\tfrac kn,\tfrac mn)=
-\\
-&=\tfrac kn\cdot\tfrac mn\le
-\\
-&\le (a+\tfrac1n)\cdot(b+\tfrac1n),
-\end{align*}
-which contradicts \ref{s(a,b)>}.
 
 \columnbreak
 
@@ -435,6 +401,25 @@ a> \tfrac kn&\ge a-\tfrac1n,
 \\
 b>\tfrac mn&\ge b-\tfrac1n.
 \end{align*}
+
+\end{multicols}
+\setlength{\columnseprule}{0pt}
+
+\raggedcolumns\setlength{\multicolsep}{.5mm}
+\setlength{\columnseprule}{1pt}
+\begin{multicols}{2}
+By \ref{s(a,b)>s(a',b')} and \ref{eq:a(a,b)=ab-}, we get that
+\begin{align*}
+s(a,b)&\le s(\tfrac kn,\tfrac mn)=
+\\
+&=\tfrac kn\cdot\tfrac mn\le
+\\
+&\le (a+\tfrac1n)\cdot(b+\tfrac1n),
+\end{align*}
+which contradicts \ref{s(a,b)>}.
+
+\columnbreak
+
 By \ref{s(a,b)>s(a',b')} and \ref{eq:a(a,b)=ab-}, we get that
 \begin{align*}
 s(a,b)&\ge s(\tfrac kn,\tfrac mn)=
@@ -472,13 +457,14 @@ Let $A'$ and $B'$ denote the footpoints of $A$ and $B$
 on the line~$(CD)$.
 
 Note that $ABB'A'$ is a rectangle with sides $a$ and $h$.
-By Proposition~\ref{thm:area-rect},
+By Theorem~\ref{thm:area-rect},
 \[\area( \solidsquare ABB'A')=h\cdot a.
 \eqlbl{eq:ABBA}\]
 
 }
 
-Without loss of generality, we may assume that  $\solidsquare ABCA'$ 
+If $A'=D$, the result follows from \ref{eq:ABBA}.
+Without loss of generality, we may assume that $\solidsquare ABCA'$
 contains $\solidsquare ABCD$ and $\solidsquare ABB'A'$.
 In this case, $\solidsquare ABCA'$ admits two subdivisions: 
 \[\solidsquare ABCA'=\solidsquare ABCD\cup\solidtriangle AA'D=\solidsquare ABB'A'\cup\solidtriangle BB'C.\]
@@ -586,7 +572,7 @@ From above and Proposition~\ref{prop:area-parallelogram}, we get that
 \qedsf
 
 \begin{thm}{Exercise}\label{ex:three-trig}
-Let $h_A$, $h_B$, and $h_C$ denote the altitudes of $\triangle ABC$ from vertices $A$, $B$, and $C$ respectively.
+Let $h_A$, $h_B$, and $h_C$ denote the altitudes of a nondegenrarate triangle $ABC$ from vertices $A$, $B$, and $C$ respectively.
 Note that from Theorem~\ref{thm:area-of-triangle},
 it follows that
 \[h_A\cdot BC=h_B\cdot CA=h_C\cdot AB.\]
@@ -627,21 +613,16 @@ Show that
 
 \begin{thm}{Exercise}\label{ex:subdivision}
 Show that every polygonal set admits a subdivision into a finite collection of solid triangles and a degenerate set.
-Conclude that for every polygonal set, its area is uniquely defined.
+Conclude that any two area functions agree on every polygonal set.
 \end{thm}
 
 \section{The area method}
 
 In this section, we give examples of proofs using the properties of the area function.
-These proofs are not truly elementary --- the price for the existence of the area function is high.
+The trick is to compute area in two different ways.
+Note that these proofs are not truly elementary --- the price for the existence of the area function is high.
 
-{
 
-\begin{wrapfigure}{r}{20 mm}
-\vskip-0mm
-\centering
-\includegraphics{mppics/pic-312}
-\end{wrapfigure}
 
 We start with the proof of the \index{Pythagorean theorem}Pythagorean theorem.
 In the Elements of Euclid, the Pythagorean theorem was formulated as equality  \ref{eq:pyth+area} below,
@@ -656,7 +637,6 @@ of a right triangle.
 Let $\mathcal{K}_{x}$ be the solid square with side~$x$.
 Denote by $\mathcal{T}$ the right solid triangle with legs $a$ and $b$.
 
-}
 
 Let us construct two subdivisions of $\mathcal{K}_{a+b}$:
 \begin{enumerate}[1.]
@@ -669,6 +649,12 @@ and four solid right triangles congruent to $\mathcal{T}$;
 see the second picture.
 
 \end{enumerate}
+
+\begin{wrapfigure}{r}{20 mm}
+\vskip-3mm
+\centering
+\includegraphics{mppics/pic-312}
+\end{wrapfigure}
 
 Applying Proposition~\ref{prop:subdivision} a few times,
 we get that
@@ -708,7 +694,7 @@ Show that the sum of distances from a point to the sides of an equilateral trian
 \end{thm}
 
 \begin{thm}{Claim}\label{clm:area-ratio}
-Assume  that two triangles $ABC$ and $A'B'C'$ in the Euclidean plane 
+Assume  that two nondegenerate triangles $ABC$ and $A'B'C'$ in the Euclidean plane
 have equal altitudes dropped from $A$ and $A'$ respectively.
 Then
 \[\frac{\area(\solidtriangle A'B'C')}{\area(\solidtriangle ABC)}
@@ -797,27 +783,30 @@ Conclude that
 \[\frac{AB'\cdot CA'\cdot BC'}{B'C\cdot A'B\cdot C'A}=1.\]
 \end{thm}
 
-\begin{wrapfigure}[5]{r}{40 mm}
-\vskip-0mm
-\centering
-\includegraphics{mppics/pic-319}
-\end{wrapfigure}
+
 
 \begin{thm}{Exercise}\label{ex:cross-ratio-area}
-Suppose that points $L_1$, $L_2$, $L_3$, $L_4$ lie on a line $\ell$ 
-and points $M_1$, $M_2$, $M_3$, $M_4$ lie on a line $m$. 
-Assume that the lines $(L_1M_1)$, $(L_2M_2)$, $(L_3M_3)$, and $(L_4M_4)$ pass thru point $O$ that
-on neither $\ell$ nor~$m$.
+Let $O$ be a point that does not lie on lines $\ell$ and $m$.
+Choose distinct points $L_1,\dots,L_4$ on $\ell$ and assume that each line $(OL_i)$ meets $m$ at a point $M_i$.
+
+\begin{wrapstuff}[r,width=40 mm,lines=5]
+\vskip1mm
+\centering
+\includegraphics{mppics/pic-319}
+\end{wrapstuff}
 
 \begin{enumerate}[(a)]
- \item\label{ex:cross-ratio-area:a} Apply Claim~\ref{clm:area-ratio} to show that
- \[\frac{\area\solidtriangle OL_iL_j}{\area\solidtriangle OM_iM_j}=\frac{OL_i\cdot OL_j}{OM_i\cdot OM_j}\]
- for any $i\ne j$.
- \item\label{ex:cross-ratio-area:b} Use \textit{(\ref{ex:cross-ratio-area:a})} to prove that 
- \[\frac{L_1L_2\cdot L_3L_4}{L_2L_3\cdot L_4L_1}=\frac{M_1M_2\cdot M_3M_4}{M_2M_3\cdot M_4M_1};\]
- that is, the quadruples $(L_1, L_2, L_3, L_4)$ and $(M_1, M_2, M_3, M_4)$ have the same cross-ratio.
+
+\item\label{ex:cross-ratio-area:a} Apply Claim~\ref{clm:area-ratio} to show that
+\[\frac{\area\solidtriangle OL_iL_j}{\area\solidtriangle OM_iM_j}=\frac{OL_i\cdot OL_j}{OM_i\cdot OM_j}\]
+for any $i\ne j$.
+
+\item\label{ex:cross-ratio-area:b} Use \textit{(\ref{ex:cross-ratio-area:a})} to prove that
+\[\frac{L_1L_2\cdot L_3L_4}{L_2L_3\cdot L_4L_1}=\frac{M_1M_2\cdot M_3M_4}{M_2M_3\cdot M_4M_1};\]
+that is, the quadruples $(L_1, L_2, L_3, L_4)$ and $(M_1, M_2, M_3, M_4)$ have the same cross-ratio.
  
 \end{enumerate}
+
 
 \end{thm}
 
@@ -826,12 +815,11 @@ on neither $\ell$ nor~$m$.
 
 Area can be defined in the neutral planes and spheres.
 In this definition,
-the solid unit square $\mathcal{K}_1$ has to be  
-exchanged for a fixed nondegenerate polygonal set $\mathcal{U}$.
+the normalization condition (solid unit square has area 1) has to be
+exchanged to $\area \mathcal{U}=u$ for some nondegenerate polygonal set $\mathcal{U}$ and $u>0$.
 Such a change is necessary for a good reason --- 
 hyperbolic plane and sphere have no squares.
-In this case, the set $\mathcal{U}$ serves as the unit measure for area;
-changing $\mathcal{U}$ would require a conversion of area units.
+Changing $u$ means a conversion of area units.
 
 \begin{wrapfigure}{o}{26 mm}
 \vskip-0mm
@@ -839,8 +827,8 @@ changing $\mathcal{U}$ would require a conversion of area units.
 \includegraphics{mppics/pic-320}
 \end{wrapfigure}
 
-According to the standard convention, the set $\mathcal{U}$
-is chosen so that on small scales the area behaves like in the Euclidean plane.
+According to the standard convention, $\mathcal{U}$ and $u$
+are chosen so that on small scales the area behaves like in the Euclidean plane.
 For example, if $\mathcal{K}_a$ denotes the solid quadrangle $\solidsquare ABCD$ 
 with right angles at $A$, $B$, and $C$ such that  $AB=BC=a$, 
 then we may assume that
@@ -860,8 +848,7 @@ $$\defect(\triangle ABC)
 It turns out that for every neutral plane or sphere,
 there is a real number $k$
 such that 
-$$k\cdot\area(\solidtriangle ABC)+\defect(\triangle ABC)=0
-\eqlbl{eq:curv-defect}$$
+$$k\cdot\area(\solidtriangle ABC)+\defect(\triangle ABC)=0$$
 for every nondegenerate $\triangle ABC$.
 
 This number $k$ is called \index{curvature}\emph{curvature};
@@ -870,11 +857,11 @@ $k=-1$ for the h-plane,
 $k=1$ for the unit sphere (this case is proved in Lemma \ref{lem:area-spher-triangle}),
 and $k=\tfrac1{r^2}$ for the sphere of radius~$r$.
 
-Since the angles of an ideal triangle vanish, every ideal triangle in the h-plane has area~$\pi$.
+Passing to the limit, we get that every ideal triangle in the h-plane has area~$\pi$.
 Similarly, in the unit sphere, an equilateral triangle with right angles has an area of $\tfrac\pi2$.
 (Equivalently, the area of the whole unit sphere is $4\cdot\pi$.)
 
-The identity \ref{eq:curv-defect} can be used as an alternative way to introduce the area function; it works on spheres and all neutral planes, except for the Euclidean plane.
+The last identity can be used as an alternative way to introduce the area function; it works on spheres and all neutral planes, except for the Euclidean plane.
 
 \section{Quadrable sets}
 
@@ -899,11 +886,12 @@ as the necessarily unique real number $s=\area\mathcal{S}$
 such that the inequality
 \[\area\mathcal{P}\le s\le \area\mathcal{Q}
 \]
-holds for any polygonal sets $\mathcal{P}$ and $\mathcal{Q}$ such that $\mathcal{P}\subset\mathcal{S}\subset\mathcal{Q}$.
+holds for any polygonal sets $\mathcal{P}$ and $\mathcal{Q}$ such that $\mathcal{P}\subset\mathcal{S}\subset\mathcal{Q}$.%
+\footnote{Compare to the end of the proof of \ref{thm:area-rect}.}
 
 \begin{thm}{Exercise}\label{ex:circle-is-quadrable}
 Let $\mathcal{D}$ be a \index{disc}\emph{closed unit disc};
-that is, $\mathcal{D}$ is a set that contains 
+that is, $\mathcal{D}$ is a set that consists of
 the unit circle $\Gamma$ and all the points inside~$\Gamma$.
 
 Show that $\mathcal{D}$ is a quadrable set.
@@ -914,8 +902,7 @@ Since $\mathcal{D}$ is quadrable, the expression $\area\mathcal{D}$ makes sense 
 
 \medskip
 
-It turns out that the class of quadrable sets is the largest class for which 
-the area function satisfying the conditions in Section~\ref{sec:def(area)} is \textit{uniquely} defined.
+A bounded set is quadrable if and only if the inequalities above determine its area uniquely.
 
 If we do not require uniqueness, then there are ways to extend the area function to all bounded sets.
 (A set in the plane is \index{bounded set}\emph{bounded} if it lies inside a circle.)
