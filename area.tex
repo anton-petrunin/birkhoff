@@ -36,7 +36,7 @@ and on its sides $[AB]$, $[BC]$, $[CA]$
 will be called \index{triangle!solid triangle}\index{solid!triangle}\emph{solid triangle} $ABC$ and denoted by \index{25@$\solidtriangle$}$\solidtriangle ABC$.
 Note that $\solidtriangle ABC$ is defined only if $\triangle ABC$ is nondegenerate.
 
-\begin{thm}{Exercise}\label{ex:triangle-convex}
+\begin{thm}[!]{Exercise}\label{ex:triangle-convex}
 Show that every solid triangle is \index{convex set}\emph{convex};
 that is, for every pair of points $X,Y\z\in\solidtriangle ABC$,
 the line segment $[XY]$ lies in  $\solidtriangle ABC$.
@@ -85,7 +85,7 @@ if $f$ is a motion that maps $\solidtriangle ABC$ to $\solidtriangle A'B'C'$,
 then $f$ maps each vertex of $\triangle ABC$ to a vertex of $\triangle A'B'C'$.
 The latter follows from the characterization of vertices of solid triangles given in the following exercise:
 
-\begin{thm}{Exercise}\label{ex:vertex}
+\begin{thm}[!]{Exercise}\label{ex:vertex}
 Let $\triangle ABC$ be nondegenerate and $X\z\in \solidtriangle ABC$.
 Show that $X$ is a vertex of $\triangle ABC$
 if and only if there is a line $\ell$ that intersects $\solidtriangle ABC$
@@ -226,7 +226,7 @@ we will use the following statement without proof.
 An area function exists.
 \end{thm}
 
-The uniqueness of area function will be addressed in Exercise~\ref{ex:subdivision}.
+The uniqueness of the area function will be addressed in Exercise~\ref{ex:subdivision}.
 
 \section{Vanishing area and subdivisions}
 
@@ -324,14 +324,13 @@ By the additivity of area,
 \area \mathcal{P} &= \area \mathcal{Q}_1 + \area \mathcal{Q}_2 - \area (\mathcal{Q}_1 \cap \mathcal{Q}_2) \\
 &= \area \mathcal{Q}_1 + \area \mathcal{Q}_2.
 \end{aligned}
-\eqlbl{eq:areaP=areaQ+areaQ}
 \]
 
-The general is be proved by induction on $n$.
-Namely, by \ref{eq:areaP=areaQ+areaQ} the last two pieces $\mathcal{Q}_{n-1}$ and $\mathcal{Q}_n$ can be merged in $\mathcal{Q}_{n-1}\cup\mathcal{Q}_n$.
-The union intersects each of the remaining pieces $Q_1,\dots,Q_{n-2}$ in a union of two degenerate sets, which is again degenerate.
+For $n>2$, merge the last two pieces $\mathcal{Q}_{n-1}$ and $\mathcal{Q}_n$.
+By the case $n=2$, this does not change the sum of the areas.
+The union intersects each of the remaining pieces in a union of two degenerate sets, which is again degenerate.
 Therefore, we still have a subdivision, and we can repeat the same step.
-\qedsf
+\qeds
 
 \parbf{Remark.}
 Two polygonal sets $\mathcal{P}$ and $\mathcal{P}'$ are called \index{equidecomposable sets}\emph{equidecomposable} if they admit subdivisions into polygonal sets $\mathcal{Q}_1,\dots,\mathcal{Q}_n$ and $\mathcal{Q}'_1,\dots,\mathcal{Q}'_n$ such that 
@@ -374,7 +373,7 @@ Suppose $a\le a'$ and $b\le b'$.
 Then we can assume that $\mathcal{R}_{a,b}\subset \mathcal{R}_{a',b'}$, and by the monotonicity of area, we have
 \[s(a,b)\le s(a',b').\eqlbl{s(a,b)>s(a',b')}\]
 
-If $s(a,b)\ne a\cdot b$ for some $a>0$ and $b>0$, we will trap our rectangle between two rectangles with rational side lengths an arrive at a contradiction.
+If $s(a,b)\ne a\cdot b$ for some $a>0$ and $b>0$, we will trap our rectangle between two rectangles with rational side lengths and arrive at a contradiction.
 We need to consider two cases: $s(a,b)> a\cdot b$ and $s(a,b) <a\cdot b$.
 
 \raggedcolumns\setlength{\multicolsep}{.5mm}
@@ -522,11 +521,13 @@ Show that
 
 \begin{thm}{Theorem}\label{thm:area-of-triangle}
 Let $h_A$ be the altitude from $A$
-in  $\triangle ABC$ and $a=BC$.
+in a nondegenerate triangle $ABC$ and let $a=BC$.
 Then 
 \[\area(\solidtriangle ABC)=\tfrac12\cdot a\cdot h_A.\]
 
 \end{thm}
+
+Since every nondegenerate polygonal set contains a solid triangle, the theorem provides a converse of Corollary~\ref{cor:degenerate}.
 
 \parit{Proof.}
 Draw the line $m$ thru $A$ that is parallel to $(BC)$
@@ -572,7 +573,7 @@ From above and Proposition~\ref{prop:area-parallelogram}, we get that
 \qedsf
 
 \begin{thm}{Exercise}\label{ex:three-trig}
-Let $h_A$, $h_B$, and $h_C$ denote the altitudes of a nondegenrarate triangle $ABC$ from vertices $A$, $B$, and $C$ respectively.
+Let $h_A$, $h_B$, and $h_C$ denote the altitudes of a nondegenerate triangle $ABC$ from vertices $A$, $B$, and $C$ respectively.
 Note that from Theorem~\ref{thm:area-of-triangle},
 it follows that
 \[h_A\cdot BC=h_B\cdot CA=h_C\cdot AB.\]
@@ -694,7 +695,7 @@ Show that the sum of distances from a point to the sides of an equilateral trian
 \end{thm}
 
 \begin{thm}{Claim}\label{clm:area-ratio}
-Assume  that two nondegenerate triangles $ABC$ and $A'B'C'$ in the Euclidean plane
+Suppose two nondegenerate triangles $ABC$ and $A'B'C'$ in the Euclidean plane
 have equal altitudes dropped from $A$ and $A'$ respectively.
 Then
 \[\frac{\area(\solidtriangle A'B'C')}{\area(\solidtriangle ABC)}
@@ -804,7 +805,7 @@ for any $i\ne j$.
 \item\label{ex:cross-ratio-area:b} Use \textit{(\ref{ex:cross-ratio-area:a})} to prove that
 \[\frac{L_1L_2\cdot L_3L_4}{L_2L_3\cdot L_4L_1}=\frac{M_1M_2\cdot M_3M_4}{M_2M_3\cdot M_4M_1};\]
 that is, the quadruples $(L_1, L_2, L_3, L_4)$ and $(M_1, M_2, M_3, M_4)$ have the same cross-ratio.
- 
+
 \end{enumerate}
 
 
@@ -813,12 +814,13 @@ that is, the quadruples $(L_1, L_2, L_3, L_4)$ and $(M_1, M_2, M_3, M_4)$ have t
 
 \section{Neutral planes and spheres}\label{Neutral planes and spheres}
 
-Area can be defined in the neutral planes and spheres.
-In this definition,
-the normalization condition (solid unit square has area 1) has to be
-exchanged to $\area \mathcal{U}=u$ for some nondegenerate polygonal set $\mathcal{U}$ and $u>0$.
+Area can be defined in neutral planes and on spheres.
+We keep $\area\emptyset=0$ and replace $\area\mathcal{K}_1=1$
+by $\area\mathcal{U}=u$,
+where $\mathcal{U}$ is a fixed nondegenerate polygonal set
+and $u$ is a fixed positive number.
 Such a change is necessary for a good reason --- 
-hyperbolic plane and sphere have no squares.
+the hyperbolic plane and the sphere have no squares.
 Changing $u$ means a conversion of area units.
 
 \begin{wrapfigure}{o}{26 mm}
@@ -848,7 +850,7 @@ $$\defect(\triangle ABC)
 It turns out that for every neutral plane or sphere,
 there is a real number $k$
 such that 
-$$k\cdot\area(\solidtriangle ABC)+\defect(\triangle ABC)=0$$
+$$k\cdot\area(\solidtriangle ABC)+\defect(\triangle ABC)=0\eqlbl{eq:defect+area}$$
 for every nondegenerate $\triangle ABC$.
 
 This number $k$ is called \index{curvature}\emph{curvature};
@@ -858,10 +860,11 @@ $k=1$ for the unit sphere (this case is proved in Lemma \ref{lem:area-spher-tria
 and $k=\tfrac1{r^2}$ for the sphere of radius~$r$.
 
 Passing to the limit, we get that every ideal triangle in the h-plane has area~$\pi$.
+(So, $\pi$ is the \textit{definite limit} from Gauss' letter quoted in \ref{sec:Curvature} for the h-plane.)
 Similarly, in the unit sphere, an equilateral triangle with right angles has an area of $\tfrac\pi2$.
 (Equivalently, the area of the whole unit sphere is $4\cdot\pi$.)
 
-The last identity can be used as an alternative way to introduce the area function; it works on spheres and all neutral planes, except for the Euclidean plane.
+The identity \ref{eq:defect+area} can be used as an alternative way to introduce the area function; it works on spheres and all neutral planes, except for the Euclidean plane.
 
 \section{Quadrable sets}
 

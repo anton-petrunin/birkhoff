@@ -2594,15 +2594,9 @@ Cutting each polygon by diagonals from one vertex produces a subdivision into so
 \parbf{\ref{ex:pyth-2}.}
 Assuming $a>b$,
 we have subdivided $\mathcal{K}_c$ into $\mathcal{K}_{a-b}$ and four triangles congruent to~$\mathcal{T}$.
-Therefore
+It remains to rewrite and simplify the identity
 \[\area\mathcal{K}_c=\area\mathcal{K}_{a-b}+4\cdot\area\mathcal{T}.
 \eqlbl{eq:pyth-2}\]
-
-According to \ref{thm:area-of-triangle},
-$\area\mathcal{T}=\tfrac12\cdot a\cdot b$. 
-Therefore, the identity \ref{eq:pyth-2} can be written as 
-\[c^2=(a-b)^2+2\cdot a\cdot b.\]
-Simplifying, we get the Pythagorean theorem.
 
 Case $a=b$ is simpler.
 Case $b>a$ can be done in the same way.
@@ -2633,7 +2627,8 @@ Therefore,
 \[h_1+h_2+h_3=\tfrac2a\cdot\area(\solidtriangle ABC).\]
 
 \parbf{\ref{ex:area-medians}.}
-Apply \ref{thm:centroid} and \ref{clm:area-ratio} several times.
+Use \ref{clm:area-ratio} to show that a median bisects the area of a triangle.
+Apply this observation to the original triangle and to the three triangles obtained by joining its centroid to its vertices.
 
 \parbf{\ref{ex:ceva}.}
 Apply \ref{clm:area-ratio} to show that
