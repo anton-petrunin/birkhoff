@@ -43,13 +43,13 @@ Occasionally, trigonometric functions  are used.
 We use the so-called \textit{metric approach} introduced by Birkhoff.
 It means that we define the Euclidean plane as a \textit{metric space} that satisfies a list of properties (\textit{axioms}).
 This way we minimize the tedious parts
-which are unavoidable in the more classical Hilbert's approach.
+which are unavoidable in Hilbert's more classical approach.
 At the same time, the students have a chance to learn the geometry of metric spaces.
 
 Here is a dependency graph of the chapters.
 
 \begin{figure}[!ht]
-\vskip-13mm
+\vskip-4mm
 \centering
 \begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,scale=1.4,
   thick,main node/.style={circle,draw,font=\sffamily\bfseries,minimum size=8mm}]
@@ -61,19 +61,19 @@ Here is a dependency graph of the chapters.
   \node[main node] (5) at (2.5,10/6) {\ref{chap:perp}};
   \node[main node] (6) at (3.5,10/6) {\ref{chap:parallel}};
   \node[main node] (7) at (4.5,10/6) {\ref{chap:angle-sum}};
-  \node[main node] (8) at (5.5,10/6) {\ref{chap:triangle}};
+  \node[main node] (8) at (4,5/6) {\ref{chap:triangle}};
   \node[main node] (9) at (5,5/6){\ref{chap:inscribed-angle}};
   \node[main node] (10) at (4.5,0) {\ref{chap:inversion}};
   \node[main node] (11) at (3,5/6) {\ref{chap:non-euclid}};
-  \node[main node] (12) at (3.6,0){\ref{chap:poincare}};
-  \node[main node] (13) at (3,-5/6) {\ref{chap:h-plane}};
-  \node[main node] (14) at (5,-5/6) {\ref{chap:trans}};
-  \node[main node] (15) at (4.5,-10/6) {\ref{chap:proj}};
+  \node[main node] (12) at (3.5,0){\ref{chap:poincare}};
+  \node[main node] (13) at (2.5,0) {\ref{chap:h-plane}};
+  \node[main node] (14) at (4.5-.707,10/6+.707) {\ref{chap:trans}};
+  \node[main node] (15) at (4.5,10/6+1) {\ref{chap:proj}};
   \node[main node] (16) at (4,-5/6) {\ref{chap:sphere}};
-  \node[main node] (17) at (3.5,-10/6) {\ref{chap:klein}};
-  \node[main node] (18) at (5.5,0) {\ref{chap:complex}};
-  \node[main node] (19) at (5,15/6) {\ref{chap:car}};
-  \node[main node] (20) at (4,15/6) {\ref{chap:area}};
+  \node[main node] (17) at (3,-5/6) {\ref{chap:klein}};
+  \node[main node] (18) at (5,-5/6) {\ref{chap:complex}};
+  \node[main node] (19) at (4.5+.707,10/6+.707) {\ref{chap:car}};
+  \node[main node] (20) at (5.5,10/6) {\ref{chap:area}};
 
   \path[every node/.style={font=\sffamily\small}]
    (1) edge node{}(2)
@@ -85,20 +85,20 @@ Here is a dependency graph of the chapters.
    (7) edge node{}(9)
    (7) edge node{}(8)
    (8) edge[dashed] node{}(9)
-   (8) edge[dashed] node{}(19)
-  (8) edge[dashed,out=60,in=60,looseness=1.5] node{}(20)
+   %(8) edge[dashed] node{}(19)
+  %(8) edge[dashed,out=60,in=60,looseness=1.5] node{}(20)
    (7) edge node{}(20)
-   (10) edge node{}(14)
-   (14) edge node{}(15)
+   (7) edge node{}(14)
+   (7) edge node{}(15)
    (7) edge node{}(19)
    (9) edge node{}(10)
    (10) edge node{}(12)
    (10) edge node{}(16)
    (10) edge node{}(18)
    (5) edge node{}(11)
-   (11) edge node{}(12)
+   (11) edge node{}(13)
    (12) edge node{}(13)
-   (15) edge node{}(17)
+   %(15) edge node{}(17)
    (16) edge[dashed] node{}(17)
    (13) edge node{}(17);
 \end{tikzpicture}
@@ -117,7 +117,7 @@ Next, we dive into Euclidean geometry:
 (\ref{chap:cong}) Congruent triangles;
 (\ref{chap:perp}) Circles, motions, and perpendicular lines;
 (\ref{chap:parallel}) Similar triangles and (\ref{chap:angle-sum}) Parallel lines  
---- these are the first two chapters where we use Axiom~\ref{def:birkhoff-axioms:4}, an equivalent of Euclid's parallel postulate.
+--- here we first make systematic use of Axiom~\ref{def:birkhoff-axioms:4}, an equivalent of Euclid's parallel postule.
 In (\ref{chap:triangle}) we give the most classical theorems of triangle geometry;
 this chapter is included mainly as an illustration.
 
