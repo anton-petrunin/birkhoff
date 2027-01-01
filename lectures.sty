@@ -89,14 +89,24 @@ isbn=false]{biblatex}
   { \textbf{\thecontentspage}}
   [; ][.]
 
+
 \usepackage{accsupp}
 \usepackage{soul}
 \sodef\an{}{.1em}{.5em plus.1em}{.5em plus.1em minus.1em}
 
+%\newcommand\ann[1]{%
+%    \BeginAccSupp{method=escape,ActualText={#1}}%
+%      \an{#1}%
+%    \EndAccSupp{}%
+%}
+
 \newcommand\ann[1]{%
-    \BeginAccSupp{method=escape,ActualText={\detokenize{#1}}}%
-      \an{#1}%
-    \EndAccSupp{}%
+  \BeginAccSupp{
+    method=pdfstringdef,
+    ActualText={#1}%
+  }%
+    \an{#1}%  % letterspaced visible text
+  \EndAccSupp{}%
 }
 
 \def\emph{\ann}
