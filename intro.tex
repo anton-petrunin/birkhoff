@@ -26,13 +26,10 @@ $\cup$,
 $\cap$,
 $\backslash$,
 $\subset$,~$\times$.
-\item Real numbers: intervals, inequalities, algebraic identities.
-\item Limits, continuous functions, derivatives, and the intermediate value theorem.
-\item Standard functions: 
-absolute value, 
-natural logarithm,
-exponential function. 
-Occasionally, trigonometric functions  are used.
+\item Real numbers, intervals, inequalities, absolute value, and elementary algebra.
+\item Limits, continuous functions, and the intermediate value theorem.
+\item Starting with Chapter~\ref{chap:poincare}, we use logarithms and exponentials.
+\item  Starting with Chapter~\ref{chap:h-plane}, we also use trigonometry and differentiation.
 \item  Chapter~\ref{chap:trans} uses basic vector algebra.
 \item To read Chapter~\ref{chap:sphere}, it is better to have some previous experience with the \textit{scalar product}, also known as the \textit{dot product}.
 \item To read Chapter~\ref{chap:complex}, it is better to have some previous experience with complex numbers.
@@ -67,13 +64,13 @@ Here is a dependency graph of the chapters.
   \node[main node] (11) at (3,5/6) {\ref{chap:non-euclid}};
   \node[main node] (12) at (3.5,0){\ref{chap:poincare}};
   \node[main node] (13) at (2.5,0) {\ref{chap:h-plane}};
-  \node[main node] (14) at (4.5-.707,10/6+.707) {\ref{chap:trans}};
-  \node[main node] (15) at (4.5,10/6+1) {\ref{chap:proj}};
+  \node[main node] (14) at ([shift={(4.5,10/6)},rotate=-48]-1,0) {\ref{chap:trans}};
+  \node[main node] (15) at ([shift={(4.5,10/6)},rotate=-96]-1,0) {\ref{chap:proj}};
   \node[main node] (16) at (4,-5/6) {\ref{chap:sphere}};
   \node[main node] (17) at (3,-5/6) {\ref{chap:klein}};
   \node[main node] (18) at (5,-5/6) {\ref{chap:complex}};
-  \node[main node] (19) at (4.5+.707,10/6+.707) {\ref{chap:car}};
-  \node[main node] (20) at (5.5,10/6) {\ref{chap:area}};
+  \node[main node] (19) at ([shift={(4.5,10/6)},rotate=36]1,0) {\ref{chap:car}};
+  \node[main node] (20) at ([shift={(4.5,10/6)},rotate=-12]1,0) {\ref{chap:area}};
 
   \path[every node/.style={font=\sffamily\small}]
    (1) edge node{}(2)
@@ -117,7 +114,7 @@ Next, we dive into Euclidean geometry:
 (\ref{chap:cong}) Congruent triangles;
 (\ref{chap:perp}) Circles, motions, and perpendicular lines;
 (\ref{chap:parallel}) Similar triangles and (\ref{chap:angle-sum}) Parallel lines  
---- here we first make systematic use of Axiom~\ref{def:birkhoff-axioms:4}, an equivalent of Euclid's parallel postule.
+--- here we first make systematic use of Axiom~\ref{def:birkhoff-axioms:4}, an equivalent of Euclid's parallel postulate..
 In (\ref{chap:triangle}) we give the most classical theorems of triangle geometry;
 this chapter is included mainly as an illustration.
 
@@ -148,7 +145,7 @@ We encourage you to use the visual assignments on the author's website.
 
 \textbf{Classroom exercises} usually illustrate newly introduced concepts and are intended to be discussed in class.
 Exercises that are used later in the sequel are marked with an exclamation point: \textbf{Exercise!}
-A statement is marked with ``$\a$''\label{a-mark} (for example, ``\textbf{Theorem\abs}'') if its proof does not use Axiom~\ref{def:birkhoff-axioms:4}.
+A statement is marked with \index{01@"!, $\a$}``$\a$''\label{a-mark} (for example, ``\textbf{Theorem\abs}'') if its proof does not use Axiom~\ref{def:birkhoff-axioms:4}.
 This will become important starting from Chapter~\ref{chap:non-euclid}.
 
 
