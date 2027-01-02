@@ -141,14 +141,14 @@ Spell out the definitions of line and motion.
 \parbf{\ref{ex:trig==}.}
 According to the definition of a half-line,
 there is an isometry
-$f\:[P Q)\to [0,\infty)$
+$f\colon [P Q)\to [0,\infty)$
 such that $f(P)=0$.
 By the definition of an isometry, $P X=f(X)$ for every $X\z\in [P Q)$.
 Thus, $P X=r$ if and only if $f(X)=r$.
 
 Since an isometry must be bijective, the statement follows.
 
-%Fix an isometry $f\:(P Q)\to \mathbb{R}$ such that $f(P)=0$ and $f(Q)\z=q>0$.
+%Fix an isometry $f\colon (P Q)\to \mathbb{R}$ such that $f(P)=0$ and $f(Q)\z=q>0$.
 
 %Assume that $f(X)=x$.
 %By the definition of a half-line $X\in[PQ)$ if and only if $x\ge 0$.
@@ -229,7 +229,7 @@ Show that $A\mapsto B$, $B\mapsto A$, $C\mapsto C$, $D\mapsto D$ defines a motio
 conclude that $\triangle ABC\cong \triangle BAC$.
 
 \parit{(b).} Suppose $\triangle ABC\cong \triangle BCA$; so, there is a motion $m$ that maps $A\mapsto B$, $B\mapsto C$, and $C\mapsto A$.
-Show that $m\:D\mapsto D$; arrive at a contradiction.
+Show that $m\colon D\mapsto D$; arrive at a contradiction.
 
 
 %\subsection*{Chapter~\ref{chap:axioms}}
@@ -247,7 +247,7 @@ By Axiom~\ref{def:birkhoff-axioms:1},
 $(OA)=(OA')$.
 Therefore, the statement boils down to the following:
 
-\textit{Assume $f\:\mathbb{R}\to \mathbb{R}$ is a motion of the line that sends $0\mapsto 0$ and one positive number to a positive number.
+\textit{Assume $f\colon \mathbb{R}\to \mathbb{R}$ is a motion of the line that sends $0\mapsto 0$ and one positive number to a positive number.
 Then $f$ is an identity map.}
 
 The latter follows from \ref{ex:motion-of-R}.
@@ -777,10 +777,10 @@ By \ref{lem:parallelogram},
 its diagonals $[AC]$ and $[BD]$ have a common midpoint; denote it by~$M$.
 
 Use SSS and \ref{lem:parallelogram} to show the following:
-$AB=AD\ \iff\ \triangle AMB
+$AB=AD\ \Leftrightarrow\ \triangle AMB
 \cong
-\triangle AMD\ \z\iff\ \measuredangle AMB
-=
+\triangle AMD\ \z\Leftrightarrow\ \measuredangle AMB
+\z=
 \pm\tfrac\pi2$.
 
 \parbf{\ref{ex:inscribed-rhombus}.}
@@ -1221,7 +1221,7 @@ Assume $r\z>0$, $x\ne 0$, $y\ne 0$, and $x+y\ne 0$.
 Show that
 $$\frac{r^2}{(x+y)/2}
 =
-\left(\frac {r^2}x+\frac {r^2}y\right)/2\ \iff\ x=y.$$
+\left(\frac {r^2}x+\frac {r^2}y\right)/2\ \Leftrightarrow\ x=y.$$
 
 Suppose $\ell$ denotes the line passing thru $Q$, $Q'$, and the center of the inversion $O$.
 Choose an isometry $\ell\to\mathbb{R}$ that sends $O$ to $0$;
@@ -1905,7 +1905,7 @@ We can assume that $0<AB_s<AC_s<\pi$.
 Indeed, if $AC_s=\pi$, then $B$ lies on a great semicircle with ends at $A$ and $C$, and we have equality in \ref{eq:s-trig-inq}.
 Furthermore, if $A=B$ or $AC_s\le AB_s$, then there is nothing to prove.
 
-Therefore we can choose a point $X\in [AC]$ such that $|\measuredangle AOX|=|\measuredangle AOB|$.
+Therefore we can choose a point $X\z\in [AC]$ such that $|\measuredangle AOX|=|\measuredangle AOB|$.
 By \ref{ex:between}, $|\measuredangle AOX|+|\measuredangle XOC|\z=|\measuredangle AOC|$.
 
 Choose $Y\in [OB)$ such that $OY=OX$.
@@ -2081,7 +2081,7 @@ Let $Q$ be the footpoint of $P$ on the line and $\phi$ be the angle of paralleli
 \end{wrapfigure}
 
 We can assume that $P$ is the center of the absolute.
-Therefore $PQ=\cos\phi$ and
+Therefore $PQ\z=\cos\phi$ and
 \[PQ_h=\tfrac12\cdot\ln\frac{1+\cos\phi}{1-\cos\phi}.\]
 
 \parbf{\ref{ex:klein-inradius}.} 
@@ -2282,7 +2282,7 @@ Check the statement for each elementary transformation.
 Then apply \ref{prop:mob-comp}.
 
 \parbf{\ref{ex:schwarz-moebius}.}
-Note that $f\:z\mapsto\tfrac{a\cdot z+b}{c\cdot z+d}$ preserves the unit circle $|z|=1$.
+Note that $f\colon z\mapsto\tfrac{a\cdot z+b}{c\cdot z+d}$ preserves the unit circle $|z|=1$.
 Use \ref{cor:invese-comp} and \ref{prop:mob-comp} to show that $f$ commutes with the inversion $z\mapsto 1/\bar z$.
 In other words, $1/\overline{f(z)}=f(1/\bar z)$ or
 \[\frac{\bar c\cdot \bar z+\bar d}{\bar a\cdot \bar z+\bar b}
@@ -2425,8 +2425,10 @@ Choose a point $P\in \ell\cap [AC]$; if there is no such point, then $\ell$ is n
 Suppose $X$ and $Y$ are the footpoints of $P$ on the lines $(AB)$ and $(BC)$.
 Show and use that $(XY)\perp \ell$ if and only if $\ell$ bisects the angle.
 
+\pagebreak[1]%???
+
 The case $\measuredangle ABC=0$ is trivial.
-If $\measuredangle ABC=\pi$, then you need to check that $\ell\perp(AB)$.
+If $\measuredangle ABC\z=\pi$, then you need to check that $\ell\perp(AB)$.
 
 \parbf{\ref{ex:midpoint-proj}.}
 Consider a perspective projection for almost parallel planes and the center far away,

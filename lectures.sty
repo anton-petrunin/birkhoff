@@ -100,14 +100,29 @@ isbn=false]{biblatex}
 %    \EndAccSupp{}%
 %}
 
-\newcommand\ann[1]{%
-  \BeginAccSupp{
-    method=pdfstringdef,
-    ActualText={#1}%
-  }%
-    \an{#1}%  % letterspaced visible text
-  \EndAccSupp{}%
+%\newcommand\ann[1]{%
+%  \BeginAccSupp{
+%    method=pdfstringdef,
+%    ActualText={#1}%
+%  }%
+%    \an{#1}%  % letterspaced visible text
+%  \EndAccSupp{}%
+%}
+
+\pdfstringdefDisableCommands{%
+  \def\angle{∠}\def\ell{ℓ}\def\square{□}%
+  \def\Gamma{Γ}\def\Pi{Π}\def\Sigma{Σ}%
 }
+\ExplSyntaxOn
+\tl_new:N \l_ann_text_tl
+\newcommand\ann[1]{
+  \tl_set:Nn \l_ann_text_tl {#1}
+  \tl_remove_all:Nn \l_ann_text_tl {$}
+  \BeginAccSupp{method=pdfstringdef,ActualText={\l_ann_text_tl}}
+  \an{#1}
+  \EndAccSupp{}
+}
+\ExplSyntaxOff
 
 \def\emph{\ann}
 
@@ -159,8 +174,6 @@ isbn=false]{biblatex}
 
 \def\df{:=}
 %{\buildrel \mathrm{def} \over{=\!\!=}}
-
-\def\:{\colon}
 
 \def\defect{\mathop{\rm defect}\nolimits}
 \def\area{\mathop{\rm area}\nolimits}

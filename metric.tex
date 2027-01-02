@@ -151,11 +151,11 @@ holds for any four points $A$, $B$, $P$, $Q$ in a metric space.
 In this section, we define lines in a metric space.
 Once it is done the sentence \textit{``We can draw a unique line that passes thru two given points.''} becomes rigorous; see (\ref{preaxiomII}) in Section~\ref{preaxioms}. 
 
-Recall that a map $f\:\mathcal{X}\to\mathcal{Y}$
+Recall that a map $f\colon \mathcal{X}\to\mathcal{Y}$
 is a \index{bijection}\emph{bijection}
 if it gives an exact pairing of the elements of two sets.
-Equivalently, $f\:\mathcal{X}\to\mathcal{Y}$ is a bijection if it has an \index{inverse}\emph{inverse};
-that is, a map $g\:\mathcal{Y}\to\mathcal{X}$
+Equivalently, $f\colon \mathcal{X}\to\mathcal{Y}$ is a bijection if it has an \index{inverse}\emph{inverse};
+that is, a map $g\colon \mathcal{Y}\to\mathcal{X}$
 such that 
 $g(f(A))\z=A$ for any $A\in\mathcal{X}$
 and
@@ -163,7 +163,7 @@ $f(g(B))\z=B$ for any $B\in\mathcal{Y}$.
 
 Let $\mathcal X$ and $\mathcal Y$ be two metric spaces and $d_{\mathcal X}$, $d_{\mathcal Y}$ be their metrics. 
 A~map 
-$$f\:\mathcal X \z\to \mathcal Y$$ 
+$$f\colon \mathcal X \z\to \mathcal Y$$
 is
 called \index{distance-preserving map}\emph{distance-preserving} if 
 $$d_{\mathcal Y}(f(A), f(B))
@@ -178,14 +178,14 @@ An isometry from a metric space to itself is also referred to as a \index{motion
 
 \begin{thm}{Exercise}\label{ex:dist-preserv=>injective}
 Show that each distance-preserving map is \index{injective map}\emph{injective};
-that is, if $f\:\mathcal X\to\mathcal Y$ is a distance-preserving map, 
+that is, if $f\colon \mathcal X\to\mathcal Y$ is a distance-preserving map,
 then $f(A)\ne f(B)$ for every pair of distinct points $A, B\in \mathcal X$.
 
 Give an example of a distance-preserving map from a metric space to itself that is not a motion.
 \end{thm}
 
 \begin{thm}[!]{Exercise}\label{ex:motion-of-R}
-Show that if $f\:\mathbb{R}\to\mathbb{R}$ is a motion of the real line,
+Show that if $f\colon \mathbb{R}\to\mathbb{R}$ is a motion of the real line,
 then either (a)
 $f(x)=f(0)+x$ for any $x\in \mathbb{R}$, 
 or (b)
@@ -247,7 +247,7 @@ but if we write \index{60@$(PQ)$, $[PQ)$, $[PQ]$}$(PQ)$ we assume that we made a
 
 We will denote by $[P Q)$ the \index{half-line}\emph{half-line}
 that starts at $P$ and contains~$Q$. 
-Formally speaking, $[P Q)$ is a subset of $(P Q)$ that corresponds to $[0,\infty)$ under an isometry $f\:(P Q)\to \mathbb{R}$ such that $f(P)=0$ and $f(Q)>0$.
+Formally speaking, $[P Q)$ is a subset of $(P Q)$ that corresponds to $[0,\infty)$ under an isometry $f\colon (P Q)\to \mathbb{R}$ such that $f(P)=0$ and $f(Q)>0$.
 
 The subset of the line $(P Q)$ between $P$ and $Q$ is called the \index{segment}\emph{segment between} $P$ and $Q$; it is denoted by~$[P Q]$.
 Formally, the segment can be defined as the intersection of two half-lines: $[P Q]=[P Q)\cap[Q P)$.
@@ -388,7 +388,7 @@ The angle measure is also assumed to be continuous.
 Namely, the following property of angle measure will become a part of the axioms:
 
 \textit{The function}
-$$\measuredangle\:(A,O,B)\mapsto\measuredangle A O B$$
+$$\measuredangle\colon (A,O,B)\mapsto\measuredangle A O B$$
 \textit{is continuous at every triple of points $(A,O,B)$
 such that $O\ne A$ and $O\ne B$ and $\measuredangle A O B\ne\pi$.}
 
@@ -400,7 +400,7 @@ The definition is a straightforward generalization of the standard definition fo
 Let $\mathcal X$ and $\mathcal Y$ be two metric spaces,
 and $d_{\mathcal X}$, $d_{\mathcal Y}$ be their metrics.
 
-A map $f\:\mathcal X\to\mathcal Y$ is called \index{continuous}\emph{continuous} at point $A\in \mathcal X$
+A map $f\colon \mathcal X\to\mathcal Y$ is called \index{continuous}\emph{continuous} at point $A\in \mathcal X$
 if, for any $\epsilon>0$, there is $\delta>0$, such that 
 \[d_{\mathcal X}(A,A')
 <
@@ -413,7 +413,7 @@ d_{\mathcal Y}(f(A),f(A'))
 \epsilon.\]
 (Informally it means that sufficiently small changes of $A$ result in arbitrarily small changes of $f(A)$.)
 
-A map $f\:\mathcal X\to\mathcal Y$ is called \index{continuous}\emph{continuous} if it is continuous at every point $A\in \mathcal X$.
+A map $f\colon \mathcal X\to\mathcal Y$ is called \index{continuous}\emph{continuous} if it is continuous at every point $A\in \mathcal X$.
 
 One may define a continuous map of several variables in a similar manner.
 Assume $f$ is a function that returns a point in $\mathcal Y$ for a triple of points $(A,B,C)$
@@ -432,21 +432,21 @@ Let $\mathcal{X}$ be a metric space.
 \begin{enumerate}[(a)]
 \item\label{ex:dist-cont:a} Let $A\in \mathcal{X}$ be a fixed point.
 Show that the function 
-$$f\:B\mapsto
+$$f\colon B\mapsto
 d_{\mathcal{X}}(A,B)$$ 
 is continuous at every point~$B$.
-\item Show that the function $g\:(A,B)\mapsto d_{\mathcal{X}}(A,B)$ is continuous at every pair $A,B\in \mathcal{X}$.
+\item Show that the function $g\colon (A,B)\mapsto d_{\mathcal{X}}(A,B)$ is continuous at every pair $A,B\in \mathcal{X}$.
 \end{enumerate}
 
 \end{thm}
 
 \begin{thm}[!]{Exercise}\label{ex:comp+cont}
 Let $\mathcal{X}$, $\mathcal{Y}$, and $\mathcal{Z}$ be metric spaces.
-Assume that the functions $f\:\mathcal{X}\to\mathcal{Y}$
-and $g\:\mathcal{Y}\to\mathcal{Z}$ are continuous at every point,
+Assume that the functions $f\colon \mathcal{X}\to\mathcal{Y}$
+and $g\colon \mathcal{Y}\to\mathcal{Z}$ are continuous at every point,
 and $h=g\circ f$ is their composition;
 that is, $h(A)=g(f(A))$ for each $A\in \mathcal{X}$.
-Show that $h\:\mathcal{X}\to\mathcal{Z}$ is continuous at every point.
+Show that $h\colon \mathcal{X}\to\mathcal{Z}$ is continuous at every point.
 \end{thm}
 
 \begin{thm}[!]{Exercise}\label{ex:isom-cont}
@@ -469,7 +469,7 @@ Note that the triangles $A B C$ and $A C B$ are different.
 Two triangles $A' B' C'$ and $A B C$ are  
 \index{triangle!congruent triangles}
 \index{congruent!triangles}\emph{congruent}
-(briefly  \index{32@$\cong$}$\triangle A' B' C'\z\cong\triangle A B C$) if there is a motion $f\:\mathcal{X}\to\mathcal{X}$ such that 
+(briefly  \index{32@$\cong$}$\triangle A' B' C'\z\cong\triangle A B C$) if there is a motion $f\colon \mathcal{X}\to\mathcal{X}$ such that
 \[A'\z=f(A),
 \quad
 B'=f(B)
@@ -479,7 +479,7 @@ B'=f(B)
 C'=f(C).\]
 
 Let $\mathcal X$ be a metric space,
-and $f,g\:\mathcal X\to\mathcal X$ be two motions.
+and $f,g\colon \mathcal X\to\mathcal X$ be two motions.
 Note that the inverse $f^{-1}:\mathcal X\to\mathcal X$,
 as well as the composition $f\circ g:\mathcal X\to\mathcal X$,
 are also motions.

@@ -20,7 +20,7 @@ A collection of lines in the Euclidean plane is called \index{concurrent}\emph{c
 or if they are all pairwise parallel.
 A maximal set of concurrent lines in the plane is called a \index{pencil}\emph{pencil}.
 There are two types of pencils: 
-\emph{central pencils} contain all lines passing thru a fixed point called the \index{center!center of the pencil}\emph{center of the pencil}
+\emph{central pencils} contain all lines passing thru a fixed point called the \index{center!center of the pencil}\emph{center} of the pencil
 and  
 \emph{parallel pencils} contain pairwise parallel lines.
 
@@ -86,7 +86,7 @@ if the line $\ell$ is ideal, we take $\dot \ell$ to be the plane passing thru $O
 \begin{thm}{Observation}\label{obs:bijections}
 Let $P$ and $\ell$ be a point and a line in the projective plane.
 Then 
-\[P\in \ell \quad\iff\quad \dot P\subset \dot \ell,\]
+\[P\in \ell \quad\Leftrightarrow\quad \dot P\subset \dot \ell,\]
 where $\dot P$ and $\dot \ell$ are defined by the constructed bijections.
 \end{thm}
 
@@ -100,7 +100,7 @@ where $\dot P$ and $\dot \ell$ are defined by the constructed bijections.
 \end{wrapfigure}
 
 Let $O$ be a point that does not lie on planes $\Pi$ and $\Pi'$ in $\mathbb{R}^3$.
-A \index{perspective projection}\emph{perspective projection from $\Pi$ to $\Pi'$ with center $O$} maps a point $P\z\in \Pi$
+A \index{perspective projection}\emph{perspective projection} from $\Pi$ to $\Pi'$ with center $O$ maps a point $P\z\in \Pi$
 to the intersection point $P'$ of the plane $\Pi'$ and the line $(OP)$.
 
 In general, perspective projection is not a bijection between the planes.
@@ -136,7 +136,7 @@ In this case, we get a partially defined map from the plane to itself.
 We will keep the name {}\emph{perspective transformation} for such maps.
 
 For the described perspective projection, we may get the map 
-\[\beta\:(x,y)\mapsto (\tfrac 1x,\tfrac yx).
+\[\beta\colon (x,y)\mapsto (\tfrac 1x,\tfrac yx).
 \eqlbl{eq:(x,y)-perspective}\]
 This map is undefined on the line $x=0$.
 Also, points on this line are not images of points under the perspective projection.
@@ -167,7 +167,7 @@ Show that a projective transformation is affine if it maps some parallelogram to
 \begin{thm}{Theorem}\label{thm:moving}
 Given a line $\ell$ in the projective plane, there is a perspective projection that sends $\ell$ to the ideal line.
 
-Moreover, a projective transformation is either affine or, in a suitable coordinate system, it can be written as a composition of the extension of the perspective projection $\beta\:(x,y)\mapsto (\tfrac 1x,\tfrac yx)$
+Moreover, a projective transformation is either affine or, in a suitable coordinate system, it can be written as a composition of the extension of the perspective projection $\beta\colon (x,y)\mapsto (\tfrac 1x,\tfrac yx)$
 and an affine transformation.
 \end{thm}
 
@@ -363,7 +363,7 @@ The bijection between points and lines is called \index{duality}\emph{duality}\l
 if 
 \[P\in \ell
 \quad
-\iff
+\Leftrightarrow
 \quad 
 p\ni L\]
 for any point $P$ and line~$\ell$.
@@ -412,7 +412,7 @@ between $\Phi$ and $\Psi$
 such that 
 \[\dot P\subset \dot \ell
 \quad
-\iff
+\Leftrightarrow
 \quad
 \dot p\supset \dot L
 \eqlbl{iff-dual}\]
