@@ -763,7 +763,7 @@ z.O=origin;
 x.RR=1.5*u;
 path absolute;
 absolute=circle(z.O,x.RR);
-fill absolute withcolor 0;
+%fill absolute withcolor 0;
 
 z.A=(.9,.9)*u;
 z.AAA=(.8,1)*u;

@@ -1,6 +1,5 @@
 list-of-files.txt
 all-lectures.tex
-all-lectures.bbl
 lectures.sty
 title.tex
 intro.tex
